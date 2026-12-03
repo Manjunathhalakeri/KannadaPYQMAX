@@ -1,0 +1,26 @@
+# question data, outputs and sources are intentionally not tracked
+*.pdf
+*.jsonl
+*.html
+txt_*.txt
+**/au/
+**/au_en/
+**/au_en_raw/
+**/au_enin/
+**/book/
+**/book_en/
+**/dedup/
+**/st/
+**/cls/
+**/fx/rv_*.txt
+**/fx/lab_*.txt
+images/
+fonts/
+# browser profiles and temp build folders
+chrome*/
+udp_*/
+prof*/
+*.log
+err_print.txt
+__pycache__/
+*.pyc

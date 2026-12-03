@@ -1,0 +1,36 @@
+H01 | ಇತಿಹಾಸ ಪೂರ್ವ ಕಾಲ ಮತ್ತು ಇತಿಹಾಸದ ಆಕರಗಳು (Prehistory and Sources of History) | Stone Age (Palaeolithic, Mesolithic, Neolithic), Chalcolithic, Iron Age cultures, sources of history (inscriptions, coins, archaeology, historians), basic ancient history overview
+H02 | ಸಿಂಧೂ ಕಣಿವೆ ನಾಗರಿಕತೆ (Indus Valley Civilisation) | Harappan sites, town planning, seals, trade, decline, other Bronze Age cultures
+H03 | ವೈದಿಕ ಯುಗ (Vedic Age) | Rig Vedic and Later Vedic society, polity, economy, religion, Vedic literature, Upanishads, Epics, Dharmashastras
+H04 | ಜೈನ, ಬೌದ್ಧ ಮತ್ತು ಇತರ ಧಾರ್ಮಿಕ ಚಳವಳಿಗಳು (Jainism, Buddhism and Religious Movements) | Mahavira, Buddha, councils, sects, schools, texts, Ajivikas, Bhagavata/Shaiva/Vaishnava cults
+H05 | ಮಹಾಜನಪದಗಳು, ಮಗಧ ಮತ್ತು ವಿದೇಶಿ ದಾಳಿಗಳು (Mahajanapadas, Magadha and Foreign Invasions) | Sixteen Mahajanapadas, Haryanka, Shishunaga, Nanda, Persian and Greek (Alexander) invasions
+H06 | ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯ (Mauryan Empire) | Chandragupta, Bindusara, Ashoka, edicts, Arthashastra, administration, Indica, decline
+H07 | ಮೌರ್ಯೋತ್ತರ ಕಾಲ (Post-Mauryan Period) | Shunga, Kanva, Satavahana, Indo-Greek, Shaka, Parthian, Kushana, Kanishka, Gandhara and Mathura art, Kharavela
+H08 | ಸಂಗಂ ಯುಗ ಮತ್ತು ಆರಂಭಿಕ ದಕ್ಷಿಣ ಭಾರತ (Sangam Age and Early South India) | Sangam literature, Cheras, Cholas, Pandyas of the Sangam age, trade, society
+H09 | ಗುಪ್ತರು ಮತ್ತು ಹರ್ಷನ ಕಾಲ (Guptas and Harsha) | Gupta empire, Vakatakas, Harsha, Chinese pilgrims, Nalanda, post-Gupta north India
+H10 | ಪಲ್ಲವ, ಚೋಳ, ಪಾಂಡ್ಯ ಮತ್ತು ಇತರ ದಕ್ಷಿಣ ಭಾರತೀಯ ರಾಜವಂಶಗಳು (Pallavas, Cholas, Pandyas and other South Indian Dynasties) | Pallava, later Chola, Pandya, Chera, Eastern Chalukya, Kakatiya, Kalinga dynasties (Karnataka-specific dynasties go to H32)
+H11 | ಪ್ರಾಚೀನ ಭಾರತದ ಕಲೆ, ವಾಸ್ತುಶಿಲ್ಪ, ಸಾಹಿತ್ಯ ಮತ್ತು ವಿದೇಶಿ ಯಾತ್ರಿಕರು (Ancient Art, Architecture, Literature and Travellers) | Temples, stupas, caves, sculpture, inscriptions, ancient literature, science, foreign travellers and terminology of ancient India
+H12 | ಆರಂಭಿಕ ಮಧ್ಯಕಾಲೀನ ಭಾರತ (Early Medieval India) | Rajputs, Pala, Pratihara, Arab conquest of Sindh, Mahmud of Ghazni, Muhammad Ghori, Alberuni
+H13 | ದೆಹಲಿ ಸುಲ್ತಾನರು (Delhi Sultanate) | Slave, Khalji, Tughlaq, Sayyid, Lodi dynasties, administration, economy, Timur
+H14 | ವಿಜಯನಗರ, ಬಹಮನಿ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ರಾಜ್ಯಗಳು (Vijayanagara, Bahmani and Regional Kingdoms) | Vijayanagara and Bahmani (all-India view), Deccan sultanates, Bengal, Gujarat, Malwa, Jaunpur, Kashmir, Assam, Orissa kingdoms (Karnataka-focused items go to H33)
+H15 | ಮೊಘಲ್ ಸಾಮ್ರಾಜ್ಯ (Mughal Empire) | Babur to Aurangzeb, Sher Shah and Sur dynasty, Mughal administration, mansabdari, land revenue, Mughal economy and culture
+H16 | ಮರಾಠರು, ಸಿಖ್ಖರು ಮತ್ತು ನಂತರದ ಮೊಘಲರು (Marathas, Sikhs and Later Mughals) | Shivaji, Peshwas, Sikh Gurus and Ranjit Singh, Jats, Rohillas, Nawabs of Awadh and Bengal, decline of Mughals
+H17 | ಭಕ್ತಿ ಮತ್ತು ಸೂಫಿ ಚಳವಳಿಗಳು (Bhakti and Sufi Movements) | Bhakti saints, Alvars, Nayanars, Sufi orders, medieval religious thought
+H18 | ಮಧ್ಯಕಾಲೀನ ಕಲೆ, ವಾಸ್ತುಶಿಲ್ಪ, ಸಾಹಿತ್ಯ ಮತ್ತು ಪ್ರವಾಸಿಗಳು (Medieval Art, Architecture, Literature and Travellers) | Indo-Islamic architecture, painting, music, medieval literature and chronicles, foreign travellers, medieval terminology
+H19 | ಯುರೋಪಿಯನ್ನರ ಆಗಮನ (Advent of Europeans) | Portuguese, Dutch, English, French, Danish companies, Carnatic Wars, Anglo-French rivalry
+H20 | ಬ್ರಿಟಿಷ್ ಸಾಮ್ರಾಜ್ಯದ ವಿಸ್ತರಣೆ (British Expansion in India) | Plassey, Buxar, Mysore Wars, Maratha Wars, Sikh Wars, Subsidiary Alliance, Doctrine of Lapse, annexations
+H21 | ಬ್ರಿಟಿಷ್ ಆಡಳಿತ, ಕಾಯ್ದೆಗಳು ಮತ್ತು ಗವರ್ನರ್ ಜನರಲ್‌ಗಳು (British Administration, Acts and Governors-General) | Regulating Act to 1858, Charter Acts, Governors-General and Viceroys and their policies, civil services, army, police, judiciary
+H22 | ಬ್ರಿಟಿಷ್ ಆರ್ಥಿಕ ನೀತಿ ಮತ್ತು ಪರಿಣಾಮಗಳು (British Economic Policy and Impact) | Land revenue systems, drain of wealth, deindustrialisation, commercialisation of agriculture, famines, railways, modern industry, economic nationalists
+H23 | 1857ರ ದಂಗೆ ಮತ್ತು ಇತರ ದಂಗೆಗಳು (Revolt of 1857 and Other Uprisings) | 1857 revolt, centres and leaders, causes, results; tribal, peasant and sepoy uprisings before and after
+H24 | ಸಮಾಜ-ಧಾರ್ಮಿಕ ಸುಧಾರಣೆ ಮತ್ತು ಶಿಕ್ಷಣ (Socio-Religious Reform Movements and Education) | Brahmo Samaj, Arya Samaj, Ramakrishna, Aligarh, Theosophy, reformers, social legislation, English education, press and literature of the period
+H25 | ರಾಷ್ಟ್ರೀಯತೆಯ ಉದಯ ಮತ್ತು ಕಾಂಗ್ರೆಸ್ (Rise of Nationalism and the Congress) | Early associations, INC formation and sessions, Moderates, Extremists, partition of Bengal, Swadeshi, Home Rule, Lucknow Pact, Morley-Minto
+H26 | ಗಾಂಧಿ ಯುಗ (Gandhian Era) | Champaran, Rowlatt, Khilafat, Non-Cooperation, Civil Disobedience, Round Table Conferences, Quit India, Gandhi's ideas and constructive work
+H27 | ಕ್ರಾಂತಿಕಾರಿಗಳು, INA ಮತ್ತು ಇತರ ಹೋರಾಟಗಳು (Revolutionaries, INA and Other Struggles) | Revolutionary movements, Subhas Bose and INA, Left movements, peasant and labour movements, women, Dalit and princely state movements, communalism
+H28 | ಸಾಂವಿಧಾನಿಕ ಬೆಳವಣಿಗೆಗಳು ಮತ್ತು ಸ್ವಾತಂತ್ರ್ಯ (Constitutional Developments and Independence) | Acts of 1909, 1919, 1935, Simon, Cripps, Cabinet Mission, Wavell, Mountbatten Plan, Partition, integration of princely states, Constituent Assembly
+H29 | ಸ್ವಾತಂತ್ರ್ಯೋತ್ತರ ಭಾರತ (Post-Independence India) | Nehru era, wars, linguistic reorganisation of states, planning, emergency and later political history only when asked as history
+H30 | ಆಧುನಿಕ ಭಾರತದ ವ್ಯಕ್ತಿಗಳು, ಗ್ರಂಥಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳು (Modern Personalities, Books, Journals and Organisations) | Who-was-who, books and newspapers, organisations, miscellaneous modern history, chronology
+H31 | ವಿಶ್ವ ಇತಿಹಾಸ (World History) | French, American, Russian, Chinese revolutions, world wars, Industrial Revolution, renaissance, UN, Cold War, fascism, colonialism, world events
+H32 | ಕರ್ನಾಟಕದ ಆರಂಭಿಕ ರಾಜವಂಶಗಳು (Early Dynasties of Karnataka) | Kadambas, Gangas, Badami Chalukyas, Rashtrakutas, Kalyani Chalukyas, Kalachuris, Hoysalas, Seunas, Satavahanas and Mauryas in Karnataka
+H33 | ವಿಜಯನಗರ, ಬಹಮನಿ ಮತ್ತು ನಂತರದ ಕರ್ನಾಟಕ (Vijayanagara, Bahmani and Later Karnataka) | Vijayanagara empire and rulers, Bahmani and Adil Shahi, Nayakas of Keladi, Chitradurga, Karnataka medieval history
+H34 | ಮೈಸೂರು, ಕರ್ನಾಟಕದ ಆಧುನಿಕ ಇತಿಹಾಸ ಮತ್ತು ಏಕೀಕರಣ (Mysore and Modern Karnataka) | Wodeyars, Hyder Ali, Tipu Sultan, Mysore state, British rule, freedom movement in Karnataka, Kittur, Sangolli Rayanna, Unification of Karnataka
+H35 | ಕರ್ನಾಟಕದ ಕಲೆ, ಸಾಹಿತ್ಯ ಮತ್ತು ಸಂಸ್ಕೃತಿ (Art, Literature and Culture of Karnataka) | Karnataka temples and architecture, Kannada literature and poets, Veerashaiva, Haridasa, Bhakti, inscriptions, sculpture, culture of Karnataka
+H36 | ಭಾರತೀಯ ಕಲೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ (Indian Art and Culture, general) | General art and culture: dance, music, painting, languages and literature, festivals, fairs, handicrafts, UNESCO sites, religion and philosophy not tied to a particular period

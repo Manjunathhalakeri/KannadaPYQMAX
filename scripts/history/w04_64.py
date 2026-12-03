@@ -1,0 +1,17 @@
+﻿import sys; sys.path.insert(0,r"C:\Users\SCL\AppData\Local\Temp\claude\957de15588b1c4e4\dc0d8377-1b63-4e58-90a9-61cc4a396d19\scratchpad\hist")
+from addlib04 import add
+add(64,[
+("EPFO (AO/EO) 2020","Who among the following was not part of the group of 'no-changers' in the Congress Party ?",["Sardar Vallabhbhai Patel","Dr. Ansari","Babu Rajendra Prasad","Motilal Nehru"],"d"),
+("CDS-(1)-2022","Who among the following did not belong to the group of 'No-Changers' ?",["M.A. Ansari","Vithalbhai Patel","Chakravarti Rajagopalachari","Kasturi Ranga Iyengar"],"b"),
+("CDS-(2)-2021","Which one of the following is not a political method of the moderates in the National Movement ?",["Overthrow of alien rule","Constitutional agitation","Slow, orderly political progress","Mobilisation of public opinion"],"a"),
+("CAPF 2018","Which one of the following groups belongs to the same school of thought?",["J. J. Rousseau, M. Robespierre, N. Bonaparte, O. Cromwell","T. Jefferson, J. Madison, G. Washington, Abraham Lincoln","F. Engels, K. Marx, M. Bakunin, J. S. Mill","Georgi Plekhanov, Vera Zasulich, Alexandra Kollontai, V. I. Lenin"],"d"),
+("CAPF 2015","Who among the following was NOT a Communist leader in colonial India ?",["P. C. Roy","S. A. Dange","Muzaffar Ahmad","Singaravelu"],"a"),
+("CDS-(2)-2020","Which one of the following was not a demand made by the Congress moderates?",["Universal adult franchise","Repeal of the Arms Act","Extension of Permanent Settlement","Higher jobs for Indians in the army"],"a"),
+("CAPF 2018","Who among the following in Congress represented the socialist view?",["Rajendra Prasad","Narendra Dev","Maulana Azad","Sardar Patel"],"b"),
+("EPFO (AO/EO) 2020","Who among the following did not represent the militant nationalist school of thought in India ?",["Ashwini Kumar Dutt","Vishnushastri Chiplunkar","Krishna Kumar Mitra","Lala Lajpat Rai"],"c"),
+("EPFO (AO/EO) 2020","Who among the following was not a member of the Socialist group in the Congress Party ?",["Jayaprakash Narayan","Rajendra Prasad","N.G. Ranga","Narendra Dev"],"b"),
+("CAPF 2016","Which of the following is / are characteristic (s) of the debate between \"Anglicists\" and \"Orientalists\" in the 1830s ?\n1. The Anglicists wanted to cut the money being spent on printing Sanskrit and Arabic texts.\n2. The Anglicists wanted to cut the money spent on printing Sanskrit texts, but wished to continue to print in Persian\n3. The Orientalists wanted stipend for the students of Arabic and Sanskrit\n4. The Orientalists started a new Sanskrit College in Delhi\nSelect the correct answer using the code given below :",["1 only","1, 3 and 4","1 and 3 only","2, 3 and 4"],"c"),
+("CDS (II) 2012","Which one among the following correctly describes Gandhiji's attitude towards the Swarajist leaders?",["He was not opposed to their entry into Council","He had full trust in their bona fides and considered them most valued and respected leaders","He was not in favour of maintaining warm personal relations with them","He was neutral to Government's offensive against the Swarajists and did not defend them"],"b"),
+("CDS (I) 2015","Which of the following was/were connected primarily to the communist ideology ?\n1. Kirti Kisan Party\n2. Labour Swaraj Party\nSelect the correct answer using the code given below :",["1 only","2 only","Both 1 and 2","Neither 1 nor 2"],"c"),
+("EPFO-(EO/AO)-2023","Who among the following started the Bhonsala Military School at Nashik ?",["V.D. Savarkar","M.R. Jayakar","N.C. Kelkar","B.S. Moonje"],"d"),
+])

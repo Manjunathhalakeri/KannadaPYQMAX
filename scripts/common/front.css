@@ -1,0 +1,18 @@
+﻿@font-face { font-family:"BTK"; src:url("file:///E:/History_Kannada_Book/work/fonts/BalooTamma2-Medium.ttf"); font-weight:400; }
+@font-face { font-family:"BTK"; src:url("file:///E:/History_Kannada_Book/work/fonts/BalooTamma2-Bold.ttf"); font-weight:700; }
+@page { size: 197.5mm 279.4mm; margin: 3mm 3mm 5mm 11mm; }
+html, body { margin:0; padding:0; }
+body { font-family:'BTK','Nirmala UI',Arial,sans-serif; font-weight:500; font-size:7.8pt; line-height:1.2; color:#000; }
+h1 { font-size:17pt; text-align:center; margin:3mm 0 1mm 0; }
+.sub { text-align:center; font-size:8.6pt; margin:0 0 3mm 0; border-bottom:0.8pt solid #000; padding-bottom:1.5mm; }
+h2 { font-size:10pt; margin:3mm 0 1.2mm 0; background:#000; color:#fff; padding:0.5mm 2mm; }
+table { border-collapse:collapse; width:100%; }
+th, td { border:0.5pt solid #000; padding:0.25mm 1.4mm; text-align:left; vertical-align:middle; }
+th { font-weight:700; background:#e6e6e6; text-align:center; }
+.c1 { width:15mm; text-align:center; } .c3 { width:19mm; text-align:center; }
+.tot td { font-weight:700; background:#f0f0f0; }
+.ex td:first-child { font-weight:500; }
+.note { font-size:7.4pt; margin-top:1.5mm; }
+.two { display:flex; gap:3mm; align-items:flex-start; } .two table { width:50%; font-size:7.4pt; } .c4 { width:13mm; text-align:center; }
+
+

@@ -1,0 +1,21 @@
+@font-face { font-family:"NK"; src:url("file:///E:/History_Kannada_Book/work/fonts/NotoSansKannada-Regular.ttf"); font-weight:400; }
+@font-face { font-family:"NK"; src:url("file:///E:/History_Kannada_Book/work/fonts/NotoSansKannada-SemiBold.ttf"); font-weight:600; }
+@font-face { font-family:"NK"; src:url("file:///E:/History_Kannada_Book/work/fonts/NotoSansKannada-Bold.ttf"); font-weight:700; }
+@font-face { font-family:"NL"; src:url("file:///E:/History_Kannada_Book/work/fonts/NotoSans-Regular.ttf"); font-weight:400; }
+@font-face { font-family:"NL"; src:url("file:///E:/History_Kannada_Book/work/fonts/NotoSans-SemiBold.ttf"); font-weight:600; }
+@font-face { font-family:"NL"; src:url("file:///E:/History_Kannada_Book/work/fonts/NotoSans-Bold.ttf"); font-weight:700; }
+@page { size: 197.5mm 279.4mm; margin: 7mm 3mm 5mm 11mm; }
+html, body { margin:0; padding:0; }
+* { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+body { font-family:'NL','NK','Nirmala UI',Arial,sans-serif; font-weight:600; font-size:7.3pt; line-height:1.18; color:#000; }
+h1 { font-size:16pt; text-align:center; margin:0 0 0 0; padding:2mm 2mm 0.6mm 2mm; color:#ffd60a; background:linear-gradient(90deg,#064e3b 0%,#047857 100%); border-radius:1.6mm 1.6mm 0 0; }
+.sub { text-align:center; font-size:8pt; margin:0 0 2.5mm 0; padding:0.6mm 2mm 1.8mm 2mm; color:#ecfdf5; background:linear-gradient(90deg,#064e3b 0%,#047857 100%); border-radius:0 0 1.6mm 1.6mm; }
+h2 { font-size:9.6pt; margin:2.5mm 0 1mm 0; background:#3b3893; color:#ffd60a; padding:0.5mm 2mm; border-radius:0.8mm; }
+table { border-collapse:collapse; width:100%; }
+th, td { border:0.4pt solid #6ee7b7; padding:0.2mm 1.3mm; text-align:left; vertical-align:middle; }
+th { font-weight:700; background:#d1fae5; color:#065f46; text-align:center; }
+.c1 { width:15mm; text-align:center; } .c3 { width:19mm; text-align:center; }
+.tot td { font-weight:700; background:#ecfdf5; color:#065f46; }
+.ex td:first-child { font-weight:600; }
+.note { font-size:7pt; margin-top:1.5mm; }
+.two { display:flex; gap:3mm; align-items:flex-start; } .two table { width:50%; font-size:7.1pt; } .c4 { width:13mm; text-align:center; }

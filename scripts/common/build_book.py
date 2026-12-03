@@ -1,0 +1,229 @@
+import re, sys, os, html, subprocess
+parts = sys.argv[1]; out_html = sys.argv[2]
+PAGE_W = sys.argv[3] if len(sys.argv) > 3 else "197.6mm"
+PAGE_H = sys.argv[4] if len(sys.argv) > 4 else "279.4mm"
+
+def rd(n):
+    with open(os.path.join(parts, n), encoding="utf-8-sig") as f: return f.read()
+
+import glob as _glob
+def lst(prefix):
+    return sorted(os.path.basename(p) for p in _glob.glob(os.path.join(parts, prefix + "*.md")))
+qtext = "".join(rd(n) for n in lst("q_"))
+atext = "".join(rd(n) for n in lst("a_")) + "".join(rd(n) for n in lst("ax_"))
+ptext = "".join(rd(n) for n in lst("points_"))
+ttext = rd("tables.md") if os.path.exists(os.path.join(parts, "tables.md")) else ""
+META = {"title": "Chapter", "sub": "", "doctitle": "Polity"}
+if os.path.exists(os.path.join(parts, "meta.txt")):
+    for ln in rd("meta.txt").splitlines():
+        if "=" in ln:
+            k, v = ln.split("=", 1); META[k.strip()] = v.strip()
+
+# ---------- order & numbering ----------
+ids = []
+for m in re.finditer(r"\*\*Q\{\{([A-Z0-9]+)\}\}\.\*\*", qtext):
+    if m.group(1) not in ids: ids.append(m.group(1))
+num = {i: k+1 for k, i in enumerate(ids)}
+
+def inline(s):
+    """markdown-ish inline to html: escape, **bold**, !!red!!, Q{{ID}} refs"""
+    s = html.escape(s, quote=False)
+    s = re.sub(r"Q\{\{([A-Z0-9]+)\}\}", lambda m: "Q" + str(num[m.group(1)]), s)
+    s = re.sub(r"!!(.+?)!!", r'<span class="r">\1</span>', s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    return s
+
+# ---------- questions ----------
+q_entries = {}   # id -> dict(stem, tags, lines)
+q_sequence = []  # list of ("h", text) or ("q", id)
+cur = None
+for line in qtext.splitlines():
+    if line.startswith("### "):
+        q_sequence.append(("h2", line[4:].strip())); cur = None; continue
+    if line.startswith("## "):
+        q_sequence.append(("h2", line[3:].strip())); cur = None; continue
+    m = re.match(r"\*\*Q\{\{([A-Z0-9]+)\}\}\.\*\*\s*(.*)$", line)
+    if m:
+        qid = m.group(1); rest = m.group(2)
+        tm = re.search(r"\*\*\[(.+?)\]\*\*\s*$", rest)
+        tags = tm.group(1) if tm else ""
+        stem = rest[:tm.start()].strip() if tm else rest.strip()
+        q_entries[qid] = {"stem": stem, "tags": tags, "lines": []}
+        q_sequence.append(("q", qid)); cur = qid; continue
+    if cur and line.strip():
+        q_entries[cur]["lines"].append(line.strip())
+
+# ---------- answers ----------
+a_entries = {}
+blocks = re.split(r"(?m)^(?=\*\*Q\{\{[A-Z0-9]+\}\}\. Correct Answer)", atext)
+for b in blocks:
+    m = re.match(r"\*\*Q\{\{([A-Z0-9]+)\}\}\. Correct Answer: \(([A-D])\)\s*(.*?)\*\*\s*\n", b)
+    if not m: continue
+    qid, letter, atxt = m.group(1), m.group(2), m.group(3)
+    body = b[m.end():]
+    def grab(label):
+        mm = re.search(r"\*\*" + re.escape(label) + r":\*\*\s*(.*?)(?=\n\*\*[A-Z][^*]+:\*\*|\n#{2,3} |\Z)", body, re.S)
+        return mm.group(1).strip() if mm else ""
+    core = grab("Core Concept (Deep Dive)")
+    elim = grab("Option Elimination & Logic Trick")
+    a_entries[qid] = {"letter": letter.lower(), "atxt": atxt, "core": core, "elim": elim}
+
+# ---------- points ----------
+points = {}
+for sec in re.split(r"(?m)^## ", ptext):
+    sec = sec.strip()
+    if not sec: continue
+    qid, _, rest = sec.partition("\n")
+    qid = qid.strip()
+    imp, sp = [], []; target = imp
+    for ln in rest.splitlines():
+        if ln.strip() == "SP:": target = sp; continue
+        if ln.startswith("- "): target.append(ln[2:].strip())
+    points[qid] = {"imp": imp, "sp": sp}
+
+# ---------- extra explanation paragraphs ----------
+extra = {}
+for n_ in lst("extra_"):
+    for sec in re.split(r"(?m)^## ", rd(n_)):
+        sec = sec.strip()
+        if not sec: continue
+        qid, _, rest = sec.partition("\n")
+        extra[qid.strip()] = [p.strip() for p in re.split(r"\n\s*\n", rest) if p.strip()]
+
+# ---------- tables ----------
+tables = {}
+for sec in re.split(r"(?m)^## after=", ttext):
+    sec = sec.strip()
+    if not sec: continue
+    qid, _, rest = sec.partition("\n")
+    title = ""; rows = []
+    for ln in rest.splitlines():
+        if ln.startswith("### "): title = ln[4:].strip()
+        elif ln.startswith("|") and not re.match(r"^\|\s*-", ln):
+            rows.append([c.strip() for c in ln.strip().strip("|").split("|")])
+    h = '<div class="tbl"><p class="tt">' + inline(title) + '</p><table>'
+    for i, r in enumerate(rows):
+        tag = "th" if i == 0 else "td"
+        h += "<tr>" + "".join(f"<{tag}>{inline(c)}</{tag}>" for c in r) + "</tr>"
+    h += "</table></div>"
+    tables[qid.strip()] = h
+
+# ---------- checks ----------
+missing = [i for i in ids if i not in a_entries]
+nopts = [i for i in ids if i not in points]
+if missing: raise SystemExit("no answer for " + str(missing))
+for i in nopts: points[i] = {"imp": [], "sp": []}
+extra_a = [i for i in a_entries if i not in ids]
+if extra_a: print("WARNING answers without question:", extra_a)
+if nopts: print("entries without points:", len(nopts))
+
+def norm_tags(tags):
+    parts_ = [t.strip() for t in tags.split("/")]
+    outl = []
+    for t in parts_:
+        if t in ("PW OnlyIAS Model", "Arihant GS") or t.startswith("Probable"):
+            t = "Model"
+        elif t == "SSC (Pinnacle)":
+            t = "SSC"
+        elif t == "Brahmastra (KPSC)":
+            t = "KPSC"
+        if t not in outl: outl.append(t)
+    # a real exam tag makes the "Model" label redundant
+    if len(outl) > 1 and "Model" in outl: outl.remove("Model")
+    return " / ".join(outl)
+
+def split_options(line):
+    # "(A) x  (B) y" -> ["(a) x", "(b) y"]
+    parts_ = re.split(r"\s*(?=\([A-D]\)\s)", line)
+    outl = []
+    for p in parts_:
+        p = p.strip()
+        if not p: continue
+        p = re.sub(r"^\(([A-D])\)", lambda m: "(" + m.group(1).lower() + ")", p)
+        outl.append(p)
+    return outl
+
+def render_question(qid):
+    q = q_entries[qid]
+    n = num[qid]
+    h = f'<div class="qb"><p class="q"><b>{n}.</b> {inline(q["stem"])} <span class="tag">[{inline(norm_tags(q["tags"]))}]</span></p>'
+    for ln in q["lines"]:
+        if re.match(r"^\([A-D]\)\s", ln):
+            for o in split_options(ln):
+                h += f'<p class="op">{inline(o)}</p>'
+        elif re.match(r"^(List|Codes|Code|Act:|Provision:|Statement-|Reason|Assertion|Which|How many|Select|What is|Choose)", ln):
+            h += f'<p class="st0">{inline(ln)}</p>'
+        else:
+            h += f'<p class="st">{inline(ln)}</p>'
+    h += "</div>"
+    return h
+
+def render_answer(qid):
+    a = a_entries[qid]; p = points[qid]; n = num[qid]
+    wrap = os.environ.get("NOAB") != "1"
+    h = ('<div class="ab">' if wrap else '<p class="gap"></p>') + f'<p class="ans">{n}. ANSWER: ({a["letter"]}) {inline(a["atxt"])}</p>'
+    h += '<p class="h">EXPLANATION</p>'
+    for para in re.split(r"\n\s*\n", a["core"]):
+        if para.strip(): h += f"<p>{inline(para.strip())}</p>"
+    for para in extra.get(qid, []):
+        h += f"<p>{inline(para)}</p>"
+    if a["elim"]:
+        h += f'<p><b>Elimination logic:</b> {inline(a["elim"])}</p>'
+    if p["imp"]:
+        h += '<p class="h r">IMPORTANT POINTS</p><ul>' + "".join(f"<li>{inline(x)}</li>" for x in p["imp"]) + "</ul>"
+    if p["sp"]:
+        h += '<p class="h">SPECIAL POINTS</p><ul>' + "".join(f"<li>{inline(x)}</li>" for x in p["sp"]) + "</ul>"
+    if wrap: h += "</div>"
+    if qid in tables: h += tables[qid]
+    return h
+
+CSS = f"""
+@page {{ size: {PAGE_W} {PAGE_H}; margin: 3mm; }}
+html, body {{ margin:0; padding:0; }}
+body {{ font-family: Arial, Helvetica, sans-serif; font-size:7.6pt; line-height:1.16; color:#000; }}
+h1 {{ font-size:11.5pt; margin:0 0 1.2mm 0; padding-bottom:0.5mm; border-bottom:0.7pt solid #000; column-span:all; }}
+.sub {{ font-size:7.2pt; margin:0 0 1.5mm 0; column-span:all; }}
+.cols {{ column-count:3; column-gap:3.5mm; column-fill:auto; }}
+h2 {{ font-size:8.8pt; margin:2mm 0 0.8mm 0; padding-bottom:0.3mm; border-bottom:0.5pt solid #000; break-after:avoid; }}
+p {{ margin:0 0 0.45mm 0; text-align:left; }}
+.qb {{ break-inside:avoid; margin-top:1.1mm; }}
+.ab {{ margin-top:1.6mm; }}
+.gap {{ margin-top:1.6mm; }}
+.pb {{ break-before:page; }}
+h2.part {{ font-size:10pt; border-bottom:0.8pt solid #000; margin-top:0; }}
+.q {{ font-size:8.2pt; font-weight:bold; }}
+.tag {{ font-weight:normal; font-size:6.8pt; }}
+.op, .st {{ font-size:7.7pt; margin-left:3.2mm; text-indent:-3.2mm; margin-bottom:0.3mm; }}
+.st0 {{ font-size:7.7pt; }}
+.ans {{ font-weight:bold; font-size:7.8pt; margin-top:0.5mm; }}
+.h {{ font-weight:bold; font-size:7.4pt; margin-top:0.8mm; break-after:avoid; }}
+.r {{ color:#b00000; font-weight:bold; }}
+ul {{ margin:0 0 0.4mm 3.2mm; padding:0; }}
+li {{ margin:0; }}
+.tbl {{ break-inside:avoid; margin:1mm 0 1.2mm 0; }}
+.tt {{ font-weight:bold; font-size:7.2pt; margin-bottom:0.3mm; }}
+table {{ border-collapse:collapse; width:100%; font-size:6.6pt; line-height:1.15; }}
+th, td {{ border:0.3pt solid #000; padding:0.3mm 0.6mm; vertical-align:top; text-align:left; }}
+th {{ font-weight:bold; }}
+"""
+
+body = []
+body.append('<h1>' + html.escape(META["title"]) + '</h1>')
+body.append('<p class="sub">' + html.escape(META["sub"]) + '</p>')
+def htitle(t):
+    return "Probable and High-Yielding Practice MCQs" if t.startswith("PART 1B") else t
+body.append('<div class="cols">')
+body.append('<h2 class="part">QUESTIONS</h2>')
+for kind, val in q_sequence:
+    if kind == "h2": body.append(f"<h2>{inline(htitle(val))}</h2>")
+    else: body.append(render_question(val))
+body.append("</div>")
+body.append('<div class="cols pb">')
+body.append('<h2 class="part">ANSWERS AND EXPLANATIONS</h2>')
+for kind, val in q_sequence:
+    if kind == "h2": body.append(f"<h2>{inline(htitle(val))}</h2>")
+    else: body.append(render_answer(val))
+body.append("</div>")
+doc = "<!DOCTYPE html><html><head><meta charset='utf-8'><title>" + html.escape(META["doctitle"]) + "</title><style>" + CSS + "</style></head><body>" + "\n".join(body) + "</body></html>"
+with open(out_html, "w", encoding="utf-8") as f: f.write(doc)
+print("entries", len(ids), "html chars", len(doc))
