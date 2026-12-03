@@ -1,0 +1,334 @@
+﻿## flags_V01_01.txt
+G00029 | printed b | correct a | Synecology = community ecology, study of communities in relation to environment; option b is garbled
+G00030 | DROP | question garbled (statements labelled A-D inside stem, 'chemical environment' premise unsound, no valid option)
+G00006 | NOTE | Ecology = study of organisms and their environment; 'Environment' is the only acceptable option
+G00083 | NOTE | key accepts Universal Encyclopedia; source attribution of the definition is not firmly settled
+G00084 | NOTE | key answer 'Only 2' kept; question is vaguely worded
+G00042 | NOTE | 'Greenels' is a misprint of Joseph Grinnell (1917)
+## flags_V02_01.txt
+G00080 | printed a | correct c | Soil is abiotic; Animal (option c) is the biotic component
+G00238 | printed d | correct c | UPSC 2012 key: nutrient cycling (and crop pollination option) is the supporting service; maintenance of diversity is not a listed supporting service
+G00082 | NOTE | embedded (a)-(d) statement letters clashed with options; renumbered statements 1-4 and options as 1 only / 1 and 2 / all four / 1, 2 and 4 (answer c unchanged)
+G01201 | NOTE | mangrove treated as wetland/aquatic transition, ash pond not an ecosystem, so 3 terrestrial (forest, grassland, desert)
+## flags_V02_02.txt
+G01112 | DROP | match-the-list options garbled (only numbers 1/2/1/4, no complete codes) and source mapping inconsistent
+G01204 | NOTE | all six accepted as per source (mulberry is cultivated but listed in deciduous biome)
+G01208 | NOTE | statement 3 false (more animal phyla in oceans), answer b as printed
+G00034 | NOTE | oligotrophic is a trophic status rather than a zone; key answer b accepted
+## flags_V02_03.txt
+G00625 | printed d | correct a | Ocean water density depends on temperature and salinity, not phytoplankton; only statements 1 and 2 hold (UPSC 2012 key is a)
+G01205 | NOTE | Stem contained stray text 'Hence, option (d) is correct.' (contradicts key a); removed it; statement 1 true, statement 2 false, so (a)
+G01221 | NOTE | Strictly the hadal zone/trenches is deepest, but the source and key treat abyssal plains as the deepest zone; kept printed c
+G01224 | NOTE | Statement 3 arguable (west-coast rivers form estuaries, east-coast form deltas) but key/source give none correct; kept printed d
+## flags_V02_04.txt
+G00120 | NOTE | Arguable; key treats omnivores (feeding at several levels including the top) as reaching the highest trophic level; kept printed c
+G01193 | NOTE | Option (b) is loosely worded (ratio of energy between successive trophic levels) but is the accepted key; kept printed b
+## flags_V02_05.txt
+G00131 | printed c | correct b | Fertilizer N broken down by soil bacteria releases nitrous oxide N2O (a GHG); NO3 is the nitrate ion, not a gas; key arguable (source says nitrate)
+G00993 | NOTE | Answer (a) follows the official UPSC 2022 key; cloves as an N-fixer is doubtful botanically, but amaranth, purslane and spinach are not
+G00542 | NOTE | Ocean is the largest active carbon reservoir among the options; lithosphere carbonates are larger overall but not an option
+## flags_V02_06.txt
+G00043 | printed a | correct c | Durable/stable biotic group is the climax community; ecotone is a transition zone between ecosystems
+## flags_V03_01.txt
+G00240 | printed c | correct d | Alpha/beta/gamma diversity are scales for measuring biodiversity (C) and the terms were proposed by Whittaker (D); richness (A) fits alpha only and Simpson index (B) is a different measure
+G01242 | NOTE | statement 2 is really a relative-abundance/Simpson-type definition; source key accepts both correct, so (C) kept
+G00016 | NOTE | coral reefs are also very diverse (marine); exam key is tropical rain forest
+## flags_V03_02.txt
+G00196 | NOTE | Himalayas (c) is also a hotspot; key is Western Ghats (a) as one of the top-eight hottest hotspots
+G00203 | NOTE | 36 is current (since 2016); older keys give 34 or 35
+## flags_V03_03.txt
+G00206 | NOTE | Nicobar Islands fall in the Sundaland hotspot (Andaman partly Indo-Burma); exam key (a) accepted
+G00264 | NOTE | Key (a) accepted: whole Mediterranean Basin is a hotspot but 'Eastern Mediterranean' and 'North-Western Australia' (hotspot is South-West) treated as wrong by the exam key
+G01274 | NOTE | Source SRC lists climate change/overexploitation; standard Evil Quartet = habitat loss, over-exploitation, alien invasion, co-extinction; answer (b) unchanged
+## flags_V03_04.txt
+G00164 | printed d | correct b | Red Data Book is chiefly a record of rare/endangered species; extinct species only a sub-part
+G00291 | DROP | ambiguous: 'crocodile' is not one species and Asian elephant is IUCN Endangered, so printed key (a) is unreliable
+G00290 | NOTE | IUCN: gharial CR, leatherback and swamp deer VU; exam key (c) (all Schedule I threatened) accepted
+G00141 | NOTE | Asiatic wild ass currently IUCN Near Threatened; exam key (a) accepted
+## flags_V03_05.txt
+G00219 | printed d | correct b | National Park is in-situ; germplasm bank is ex-situ
+G01153 | DROP | option (d) text truncated in source ("(FAO)of"); cannot copy option text
+G00261 | NOTE | key answer (b): Mandasaru Gorge is in Kandhamal; Satkosia Gorge BHS status/district not independently verified
+G01234 | NOTE | key (b); Deorai-Maharashtra and Kovil Kadu-Puducherry/Tamil Nadu accepted; Ki Law Niam is Meghalaya (Khasi), not Manipur
+## flags_V03_06.txt
+G00088 | NOTE | question says 150 billion years (should be million); key answer Olive Ridley kept
+G01282 | NOTE | key (c): BIOFIN launched by UNDP; gives technical support, not direct grants
+G00243 | printed c | correct b | UPSC key: squirrels nest in trees, not burrows; statements 2 and 3 correct
+G00246 | printed c | correct b | lion-tailed macaque is diurnal; civet and sambar are nocturnal/crepuscular
+## flags_V03_07.txt
+G00252 | NOTE | Statement I is loosely worded but the exam key accepts (a); Western Ghats hold the largest single Asian elephant population.
+G00306 | NOTE | Fifth option (E) kept; answer Bhagalpur (D) per source.
+G01291 | NOTE | Ghol fish is not listed Vulnerable by IUCN; key a.
+G01293 | NOTE | Gharial is Critically Endangered on IUCN, so statement 2 is wrong; key b.
+G01311 | NOTE | Statement 3 accepted per printed key (Asiatic prides are small, males mostly separate).
+## flags_V03_08.txt
+G00090 | printed d | correct b | Taxol is an anticancer drug, not for Parkinson's; only statements 1 and 2 are correct.
+G01326 | NOTE | Blackbuck is IUCN Least Concern but Schedule I in India; exam key c accepted.
+G00089 | NOTE | Source explanation claims both correct, but statement 2 (tropical rain forest) is wrong; UPSC key a.
+## flags_V04_01.txt
+G01132 | DROP | Match list has no fully correct option (teak = Central India, cinchona is not Central India; printed key (a) is wrong on A and D)
+G01100 | NOTE | Printed (d) kept as factually correct (temperate evergreen 2000-3500 m, E and W Himalaya); commission's official key was reportedly (c), which is doubtful
+G01125 | NOTE | Option (b) is also partly valid; key (c) used
+G01138 | NOTE | Sal is mainly moist deciduous; (a) is the only deciduous option, key accepted
+G00085 | NOTE | The 20 percent oxygen claim for the Amazon is the popular exam key, scientifically disputed
+G01099 | NOTE | Karnataka also has teak; key (a) used as printed
+## flags_V04_02.txt
+G01145 | DROP | Options garbled (codes lost, options show single digits); cannot be answered
+G01219 | printed c | correct b | Rosewood, mahogany and ebony are tropical evergreen species; semi-evergreen species are white cedar, hollock, kail; statement 3 is wrong
+G01149 | NOTE | Textbook key (b) used; later ISFR forest-type data show dry deciduous may be larger
+G01146 | NOTE | Rare term diluvial forests; key (a) Andaman used
+G00301 | NOTE | Revisit period of NFI 2016 given as 5 years per source key
+## flags_V04_03.txt
+G01473 | printed d | correct a | ISFR 2023: additional carbon sink 2.29 bn t CO2e (2005-2021) is still short of the NDC target of 2.5-3 bn t by 2030, so statement 3 is false; only 1 and 2 are correct
+G01128 | NOTE | arguable; kept exam key (Eastern Deccan) among the given options
+G01133 | NOTE | key reflects older FSI reports; ISFR 2021 shows Manipur 74.34% and Nagaland 73.90% (just under 75%); kept key b as only workable option
+G01134 | NOTE | forest cover is 21.71% (about 22%); 24.62% is forest plus tree cover, option 24.5% not accepted
+G01135 | NOTE | Bhutan constitution says minimum 60% (not 70%); Bhutan is still the only fitting option
+G01137 | NOTE | 90% is from the 2009 report; ISFR 2021 gives 79.33% but Arunachal Pradesh is still the only fitting option
+## flags_V04_04.txt
+G01130 | NOTE | arguable; kept exam key (1 and 4: ecological balance and people's involvement in policy/movement)
+G01469 | NOTE | stray text 'Environmental Legislations/Acts and Policies' in the stem was OCR noise and was removed
+## flags_V04_05.txt
+G01285 | DROP | two options wrong for 'incorrect' question: (c) exotic species and garbled fragment (d) about commercial farming
+G00271 | DROP | no correct option: Project Elephant launched 1992 (1991-92), options 1968-1974; printed c (1972) is wrong
+G00265 | printed a | correct a | NOTE: exam key kept; statement 2 (30% outside reserves) treated as not correct by key though source text says nearly a third live outside protected areas - arguable
+G00303 | NOTE | radio-tagging of Indian pangolin on World Pangolin Day 2020 attributed to Madhya Pradesh per source/key; not independently verified
+G01570 | NOTE | funding details of Nagar Van Yojana (statement 2) taken from printed key
+## flags_V04_06.txt
+G00325 | DROP | stem is only a title ('Jharkhand State Water Policy 2011'), question text incomplete and answer not verifiable
+G01050 | NOTE | Rhino Conservation Project dated 2005 (Indian Rhino Vision 2020) per key
+## flags_V04_07.txt
+G00330 | NOTE | 'Aquerium' digital water bank, Bengaluru, per source; arguable/low-confidence current-affairs item
+G01446 | NOTE | options loosely worded; (b) is closest to Dublin principles (equity, sustainability, participation)
+G00383 | NOTE | statement 1 (36% districts) rejected per UPSC key
+## flags_V05_01.txt
+G00934 | printed a | correct c | Protected areas are isolated habitat islands surrounded by villages, farmland and human settlements (source's "dense forest" is wrong)
+G00934 | NOTE | arguable; the exam-accepted ecological fact is human settlements around PAs
+G00827 | printed c | correct a | Andaman and Nicobar has 9 national parks versus Assam 7 (5 in 2008); a is the maximum among the options
+G01283 | NOTE | Community Reserves came via the 2002 amendment (in force 2003); the statement is treated as correct per the source
+## flags_V05_02.txt
+G00838 | DROP | option lines truncated/garbled (all four options reduced to a single digit); code options unusable
+G00843 | printed d | correct B | Kaziranga-Assam, Silent Valley-Kerala, Shirui-Manipur, Kanha-MP gives a-iv, b-i, c-ii, d-iii which is option B (printed d is wrong)
+G00841 | NOTE | key per source: Palamau 1974 (earlier than 1976, 1978, 1991 of the others)
+## flags_V05_03.txt
+G00867 | DROP | options garbled (only single numbers per option, column codes lost); correct match is Manas-Assam, Valmiki-Bihar, Salim Ali-J&K, Sultanpur-Haryana (4 3 2 1) but options cannot be reproduced
+G00868 | DROP | options garbled ((c) and (d) both read 3, codes lost); correct match is Intanki-Nagaland, Betla-Jharkhand, Shirui-Manipur, Guindy-Tamil Nadu (3 1 4 2)
+## flags_V05_04.txt
+G00885 | NOTE | source list II numbers (iii) twice (typo); read as (i) Tiger reserve, (ii) Elephant sanctuary, (iii) Rhino, (iv) Biosphere and Tiger reserve. Sundarban and Similipal are both biosphere and tiger reserves, but option b is the only consistent key.
+## flags_V05_05.txt
+G00826 | NOTE | Maharashtra has most sanctuaries among states (about 48-49); Andaman and Nicobar (UT) has more; key answer c accepted.
+G00890 | NOTE | Manas is also known for elephants and other species; exam key (tigers) accepted.
+## flags_V05_06.txt
+G01159 | printed c | correct d | Rupi Bhaba-Kinnaur, Sechu Tuan Nala-Chamba, Nargu-Mandi, Kibber-Lahaul and Spiti gives (i)(ii)(iv)(iii) = d
+G00974 | DROP | options garbled ("(a) 4 (b) 4 (c) 1 (d) 1"), correct sequence 4 3 2 1 cannot be matched to an option
+G01161 | DROP | two incorrect matches: (a) Shergarh is in Baran and (b) Bassi is in Chittorgarh, not Bundi
+G01505 | NOTE | Aola Bhatti not verifiable as UP sanctuary; printed key (only one correct) accepted
+G01509 | NOTE | Conservation reserve counts change yearly; J&K per source table accepted
+## flags_V05_07.txt
+G00905 | NOTE | option (a) "3 2 1" has only three digits (garbled); (b) 2 4 1 3 is the unique correct match
+G01512 | NOTE | Mudumalai borders Bandipur and Wayanad directly; Mukurthi is only nearby in the Nilgiris; key answer (a) kept
+## flags_V05_08.txt
+G00912 | DROP | match-list options garbled by OCR: (a) 4, (b) 4, (c) 1, (d) 3 1 2 are not valid four-digit codes
+G00910 | NOTE | 18 biosphere reserves in India (key); 12 UNESCO-recognised as of 2020
+## flags_V05_09.txt
+G00931 | printed c | correct a | Only Nilgiri (2000) and Nanda Devi (2004) were UNESCO-recognised in 2008; Manas never in WNBR, Similipal added 2009 (today (d) is also factually true, but the 2008 key is (a))
+G00337 | printed c | correct a | Gujarat has largest wetland area; inland wetlands (about 69 percent) exceed coastal (about 27 percent) in National Wetland Atlas, so statement 2 false (SRC figures dubious); verify against official key
+G01055 | DROP | options garbled (letter-code options missing numbers)
+G00334 | DROP | options garbled (codes truncated to single digits)
+G01525 | NOTE | India has designated 18 reserves, but only about 12-13 are in UNESCO WNBR; (c) is the incorrect statement
+## flags_V05_10.txt
+G00354 | NOTE | Chilika is a brackish lagoon; 'lacustrine plain' accepted per source key (d)
+G00349 | NOTE | five-option question kept with (E) option
+## flags_V05_11.txt
+G00961 | NOTE | option (b) is garbled in source ("and 2"); written as "ಕೇವಲ 2" (Only 2); answer (c) unaffected
+G00299 | NOTE | answer per ISFR 2021 (Gujarat 2nd); older 2008 key may differ
+G00862 | NOTE | Gulf of Kutch is also a marine NP but is not among the options; Gulf of Mannar chosen
+G01229 | NOTE | statement 3 accepted as correct (coral reefs exceed rainforests in animal phyla diversity, as in UPSC 2018)
+G01264 | NOTE | statement 3 accepted per source key (Andaman-Nicobar and Lakshadweep designated Hope Spots)
+## flags_V05_12.txt
+G01107 | DROP | option lines garbled (only "(a) 4 (b) 3 (c) 3 (d) 4"); code combinations unrecoverable
+G01123 | DROP | option lines garbled (only "(a) 2 (b) 4 (c) 2 (d) 4"); code combinations unrecoverable
+## flags_V06_01.txt
+G00369 | NOTE | Key answer (a) SO2 and CO accepted; HCNG mainly cuts CO/HC/CO2, NOx may rise
+G00406 | NOTE | none beyond printed key; fine
+G00416 | NOTE | coal burning accepted as the key answer
+G00427 | DROP | match-the-list options garbled (only single digits per option; codes lost) and SRC match is itself wrong
+## flags_V06_02.txt
+G01332 | printed d | correct c | CFCs are not products of coal combustion (only CO2, NOx, SOx); three of four
+G00490 | NOTE | key (c) CO and Benzene kept; (b) CO and Nicotine also arguable
+G00501 | NOTE | key (b) H2S kept; HCN and phosgene are sometimes also called inorganic
+G01333 | NOTE | option (d) text cleaned of stray OCR tail "Pollution Objective Questions for Practice Pollution"
+## flags_V06_03.txt
+G00435 | printed b | correct c | photochemical smog products are ozone, PAN, aldehydes; NOx and hydrocarbons are precursors
+G00457 | NOTE | vague options; kept printed (a) industries as the broadest source
+G00462 | NOTE | Germany/France also affected by acid rain; kept key (Canada and Norway)
+G00495 | DROP | options garbled (a) 2 (b) 1 (c) 4 (d) 1; match-the-list unusable
+G00550 | NOTE | premise doubtful (N. Indian plains soils mostly alkaline/saline); kept key (c)
+G00682 | NOTE | 0.06 ppm key, EPA 2015 standard is 0.07 ppm
+## flags_V06_04.txt
+G01345 | NOTE | claim 2 (fungal disease) is weak; kept key (d) none incorrect
+G01353 | printed a | correct b | AQI has PM2.5, PM10, NH3, O3 (four); benzene is not an AQI pollutant
+G00405 | NOTE | key (d); other options arguable
+G00440 | NOTE | key leather industry; arguable
+## flags_V06_05.txt
+G00545 | NOTE | key (d) follows source: drinking water BOD 1-2 ppm
+G00377 | NOTE | cause (nutrients) chosen over effect (b); kept printed c
+G00382 | NOTE | nitrogen as nutrient accepted as key
+G01374 | NOTE | all four accepted per source key
+G00417 | NOTE | Xenobiotics also arguable; key d Anthropogenic
+G00117 | NOTE | options C and D identical in source; answer b unaffected
+G01297 | NOTE | stray word Biodiversity removed from option D
+## flags_V06_06.txt
+G01297 | NOTE | stray word Biodiversity removed from option D
+G01374 | NOTE | all four accepted per source key
+G00417 | NOTE | Xenobiotics also arguable; key d Anthropogenic
+G00117 | NOTE | options C and D identical in source; answer b unaffected
+## flags_V06_07.txt
+G00426 | DROP | options garbled/truncated (only single numbers per option), code combinations lost
+G00438 | DROP | DDT, BHC and Gammaxene (same as BHC/lindane) all had use reduced; more than one defensible answer
+G00392 | DROP | options garbled/truncated (single digits per option), code combinations lost
+G00390 | NOTE | key 80 dB accepted; WHO gives 85 dB for 8 h exposure
+G00425 | NOTE | natural rubber is slowly biodegradable; key accepted
+G01156 | NOTE | option typo 'Only to pairs' corrected to 'Only two pairs'; pair 4 (arsenic - fertilizers) taken as correct per source
+G01196 | NOTE | statement 1 (vulture/diclofenac) arguable as biomagnification; key (all four) followed
+## flags_V06_08.txt
+G00429 | DROP | option (a) and (d) texts truncated (Rules years cut off); header text spilled into tags
+G00507 | DROP | options garbled/truncated (single digits per option); list item 4 duplicated
+G00430 | printed b | correct c | radon (decay product of uranium/radium) is the radioactive gas of concern in building materials
+G01341 | printed c | correct b | current fly ash rule is 300 km radius (not 500 km); ASHTRACK app is correct
+G00553 | NOTE | option (d) typo '(A) false but (R) false' corrected to '(R) true'; key a followed
+G00527 | NOTE | SAIL as per source key; not independently verified
+G00557 | NOTE | pulverizing matched to IV as per source key
+G01389 | NOTE | microbes treated as agents not by-product; key a followed
+## flags_V06_09.txt
+G00428 | NOTE | arguable (Sita Ashoka vs neem/poplar); followed printed key a
+G01493 | NOTE | source option (d) truncated; completed as MSIHC Rules, 1989 (statement is true; answer b unchanged)
+## flags_V06_10.txt
+G00539 | printed b | correct a | UPSC 2023 key: only statement 2 correct (biofilters nitrify ammonia; uneaten food is removed by mechanical filtration; they do not add phosphorus)
+G00466 | NOTE | arguable; followed printed key b (Hydrilla)
+## flags_V07_01.txt
+G00533 | NOTE | key 0.03 percent (textbook value); actual now ~0.04 percent
+G00572 | NOTE | NO2 is not a main GHG but is a reactive gas; O2 is the clear non-GHG
+G00585 | NOTE | options written with ASCII minus and degree sign
+## flags_V07_02.txt
+G00578 | printed d | correct a | SF6 has by far the highest GWP (about 23,000+); CH4 is only about 28
+G00590 | NOTE | water vapour is the most abundant GHG, but key accepts CO2 as most important (anthropogenic)
+G00589 | NOTE | key order CO2 > CH4 > N2O > CFCs per source percentages
+G00620 | NOTE | India's share ~5% as per 2005 key; now ~7%
+G00602 | NOTE | ozone is secondary (formed from emitted precursors); UPSC key is all four
+## flags_V07_03.txt
+G00634 | NOTE | SRC says 5000 years; CF4 lifetime is about 50,000 years; answer unchanged
+G01412 | NOTE | statement 3 (water vapour absorbs UV) is dubious; no option gives "2 only", so keyed (c) as printed
+G01413 | NOTE | SRC text says option (d) but SF6 is (c); printed c is correct
+## flags_V07_04.txt
+G01362 | printed b | correct a | acidification reduces carbonate ions (thinner shells) and reduces ocean CO2-uptake buffering, so statements 2 and 3 are false
+G00623 | NOTE | keyed 0.8 C (NASA since 1880); IPCC 2007 gave 0.74
+G00627 | NOTE | UPSC 2012 key (d) accepted (DMS from phytoplankton affects cloud formation)
+G01016 | NOTE | option (a) is loosely worded but is the only acceptable one
+G01168 | NOTE | all-true key accepted; statement 4 figures are from a source report
+G01360 | NOTE | statement 3 keyed true (coastal eutrophication causes local acidification)
+## flags_V07_06.txt
+G00637 | printed a | correct c | Statement C (Paris replacing Nagoya Protocol) is the only untrue one; D (Katowice Rulebook, COP24) is true
+G00643 | printed c | correct a | A is true; B is false because Kyoto Protocol was an extension/protocol under UNFCCC
+G00706 | NOTE | Statement D (1989 chemicals banned) treated as false per source key; Montreal Protocol entered into force 1989 with phase-out, not immediate ban
+G00700 | NOTE | Kent Moore (Toronto, 2005) reported a Tibetan Plateau ozone anomaly; accepted as the exam key answer
+## flags_V07_07.txt
+G00668 | NOTE | option (d) was truncated in the source ('Copen-'); reconstructed as Copenhagen, 2009 from the header fragment; answer (b) unaffected
+G00989 | NOTE | option (d) truncated in source; reconstructed from header fragment (2.3% to 3.1%); IPCC AR6 gives 2.3% to 1.0%, so (d) is the incorrect statement
+G01029 | NOTE | greenhouse gas (b) also defensible; kept key answer (c) climate change
+G01356 | NOTE | US and UK also submitted LT-LEDS earlier; question stem trimmed to COP27 (India) per source
+G00622 | NOTE | historically Finland (1990) had the first carbon tax; kept exam key (d) New Zealand
+G00633 | printed b | correct c | UPSC 2023 official key is (c): carbon markets do not transfer resources from the private sector to the State
+## flags_V07_08.txt
+G00661 | printed c | correct a | CDM projects are hosted in developing (non-Annex-I) countries, so statement 2 is false
+G01447 | printed c | correct b | OGDC was launched by the COP28 Presidency and Saudi Arabia, not OPEC, so statement 1 is false
+G01269 | NOTE | statement 3 (2022 UN-REDD and GGGI partnership) accepted per source key (c)
+G00655 | NOTE | GCF set up at Cancun 2010, governing instrument adopted at Durban 2011
+## flags_V07_09.txt
+G00617 | NOTE | Key accepts 2013 (draft report published); Jharkhand plan process began 2011, final/2014 report also cited
+G00618 | NOTE | Regional question; answer per source key (Saraikela Kharsawan, vulnerability score 0.78)
+G00650 | NOTE | Key says November 2020; launch month is quoted differently in some sources, kept printed key
+G00667 | NOTE | Regional/current-affairs fact; 14 ministries per source
+G00614 | NOTE | Option (d) text garbled in source (Waste of energy conservation); answer (c) nuclear unaffected
+G01012 | NOTE | Answer per JPSC key (winter and post-monsoon)
+## flags_V07_10.txt
+G01437 | printed b | correct a | Only statement 2 is correct (CCS does not remove CO2 directly from air; nuclear is not renewable; more livestock raises methane)
+G01584 | NOTE | Statement 1 says 'all' States/UTs; NAFCC targets vulnerable ones, but printed key (c) accepted
+G01432 | NOTE | Silver iodide cloud seeding included as geo-engineering per source key
+## flags_V08_01.txt
+G01007 | DROP | options garbled ("3, 1, 4, 1") and list-I/II code format broken; unanswerable as printed
+G01060 | DROP | option (d) truncated, option (b) has OCR noise, tags garbled
+G01167 | DROP | matching question options garbled (only one code row, "Answer not known" artefact); printed answer cannot be verified
+G01350 | NOTE | key treats statement 2 as incorrect (CPCB was created under Water Act 1974, Air Act only confers powers); answer (c) kept
+G01390 | NOTE | statement 3 judged from key (SRC truncated); answer (a) kept
+G01151 | NOTE | accepted exam key: Reserved > Protected > Village forest
+## flags_V08_02.txt
+G01067 | DROP | option (d) truncated; West Bengal state wild animal Act (1959) may also protect wild animals, so two options arguable; header tags garbled
+G01053 | NOTE | question says Central Government notifies, Act says State Government; answer (c) per exam key
+G01272 | NOTE | India's CAWT membership taken from source key; CAWT is a US State Department initiated partnership, not WWF
+G01528 | NOTE | India membership of CAWT taken from source key (same basis as G01272)
+G00177 | NOTE | option (d) was truncated; reconstructed as CBD 1994 from header tag; header tags cleaned to Haryana PSC Pre 2014
+G01068 | NOTE | NGRBA chaired by PM per 2014 key; authority dissolved 2020
+## flags_V08_03.txt
+G00224 | NOTE | no option reads exactly 'Convention on Biological Diversity'; (a) 'Convention on Bio-Diversity' is the closest, key accepted
+G00525 | NOTE | NEA in the source is garbled (real body: National Environment Appellate Authority, NEAA); (b) is the closest option
+G01079 | NOTE | statements A and B are duplicates (OCR typo); key (d) A, C and D accepted
+## flags_V08_04.txt
+G01492 | DROP | stem corrupted: CRZ question merged with a second unrelated question (NBWL/NTCA/CPCB) and leftover explanation text; options fit only the second
+G01483 | NOTE | statement 3 (small electroplating/foundry units) is unclear; printed key (a) only one kept (stmt 1 correct, stmt 2 wrong)
+G01484 | NOTE | amendment details (LoC highways, 15 MW thermal plants) accepted per printed key (b)
+## flags_V08_05.txt
+G01166 | DROP | options garbled (only "2, 2, 3, 1" survive; correct match is A-2, B-3, C-4, D-1 so no usable option set)
+G01033 | NOTE | "First UN IPCC Conference 1995" taken as COP-1 Berlin 1995; printed key c kept
+G01452 | NOTE | statement 1 arguable (Stockholm eliminates intentional POPs, only reduces unintentional); key b kept
+## flags_V08_06.txt
+G00714 | NOTE | ENVIS centre attribution to IIPS Mumbai (population-environment centre) per printed key c; stem wording odd
+G01308 | NOTE | statement 2 arguable (Red List assesses extinction risk, not climate vulnerability per se); key a (1 and 3 incorrect) kept
+## flags_V09_01.txt
+G00736 | DROP | options garbled (a) 3 (b) 1 (c) 2 (d) 3; the code combinations are missing, so no option can be chosen
+G00529 | NOTE | statements 1 and 2 are garbled ('in' instead of 'beyond' capacity); answered 4 only as printed
+G00535 | NOTE | radon is present only in trace amounts (radioactive, short-lived); exam key radon retained
+G00528 | NOTE | option c is oddly worded; key (d) All the above retained
+G00741 | NOTE | SDGs were adopted by the UN General Assembly, not UNDP; answer 17 unaffected
+## flags_V09_02.txt
+G00810 | NOTE | NITI SDG India Index 2020-21 score 66/60/57 is correct; the 'eight of 15 goals' wording is doubtful but key (both correct) retained
+G00760 | NOTE | Rio 1992 was UNCED (Earth Summit); option a names the 2012 Rio+20 conference; a is the only sensible option and the key
+## flags_V09_03.txt
+G01600 | NOTE | Statement 2 (monitoring by Commission on Sustainable Development) accepted as correct per printed key b; statement 1 is wrong (Rio 1992)
+G00444 | NOTE | Nuclear power also emits no atmospheric pollutants in operation; exam key is solar (b)
+## flags_V09_04.txt
+G01544 | DROP | Statement 2 (20 percent blending for Bio-CNG) is not a settled fact (20 percent is the ethanol-petrol target); source explanation truncated, cannot verify key c
+G01547 | NOTE | Printed key b (statement 2 incorrect) kept; the 'first Solar City' claim is unsettled in sources
+G00788 | NOTE | Hydro-electricity is the key answer; arguable vs solar but not an option
+G00806 | NOTE | Option (e) source text truncated; rendered as 'None of the above / more than one'
+G00809 | NOTE | Source item labels (A)-(D) renumbered 1-4 to avoid capital-letter brackets
+## flags_V09_05.txt
+G00794 | NOTE | Key answer (b): biofuel is not generally cost-effective vs fossil fuel.
+G00796 | NOTE | Potato, rice and wheat can also yield ethanol; exam key is sugarcane (c).
+G00797 | NOTE | Official key (c); statement 1 (grows naturally in arid regions) accepted.
+G01553 | NOTE | SATAT is a Ministry of Petroleum and Natural Gas scheme, so statement 2 (MNRE) is wrong; answer (a) as printed.
+G01557 | NOTE | Printed key (c) three pairs; sources swap 3G/4G descriptions, accepted as per key.
+G01531 | NOTE | Stray text after option (d) removed (not an option of this question).
+G01577 | NOTE | Stray 'Sustainable Development' text removed from the stem.
+## flags_V09_06.txt
+G01549 | NOTE | Statement 3 (TN + Gujarat over 50%) is about 46%, so treated as wrong; answer (d) as printed.
+G01559 | NOTE | Statement 2 treated as wrong (main sites: Khambhat, Kutch, Sundarbans).
+G01561 | NOTE | Stray 'Sustainable Development' text removed from option (d).
+## flags_V09_07.txt
+G00629 | DROP | Unverifiable/ill-defined 'recently introduced Greenhouse Farming' state question (no state was first; dated phrasing)
+G01586 | NOTE | Key accepts two incentives (loan + income tax); building-fee exemption not a standard national incentive
+G00712 | NOTE | Himachal Pradesh 'on the way to first carbon-free state' is the exam-accepted answer (2017 context)
+## flags_V09_08.txt
+G01532 | NOTE | Key accepts all four ministries
+G01537 | NOTE | Ranking is APEDA-data dependent; kept key order MP > Maharashtra > Rajasthan > Odisha > Karnataka
+G01538 | NOTE | Stray OCR text 'Sustainable Development' removed from option (d)
+G01578 | NOTE | Statement 3 treated as incorrect per key (India partner agency not NITI Aayog)
+G00171 | NOTE | National Dolphin Day 5 Oct as per key
+## flags_V09_09.txt
+G01077 | DROP | options garbled: only a single digit per option, full code (A B C D) lost; correct code would be 2 4 1 3
+G00169 | NOTE | statement 2 says "National Biodiversity" day; accepted as International Day for Biological Diversity 2022 theme, so key (c) 1,2,3
+G00951 | NOTE | actual name is Garden of Five Senses (Said-ul-Ajaib, near Mehrauli); question wording kept, answer Mehrauli
+G00971 | NOTE | Kew Gardens accepted as key answer (largest collection); Howrah is India's largest
+G01275 | NOTE | Lake Urmia is also shrunk, but key accepts Lake Tuz as dried up
+## flags_V09_10.txt
+G01593 | NOTE | statement 3 (alternative to BRI) treated as incorrect; CDRI's stated aim is disaster resilience, not an alternative to BRI

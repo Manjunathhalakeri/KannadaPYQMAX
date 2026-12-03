@@ -1,0 +1,13 @@
+# Brief CLS: assign Environment and Ecology MCQs to book chapters
+
+E = E:\History_Kannada_Book\work\env
+
+Read E\chapters.txt first: it lists the 9 chapters of an Environment and Ecology book (code | Kannada and English title | scope). Your task names input files E\cls\in_<nn>.txt with lines `gid | question stem | options in short form` (English). For EVERY line decide the single best chapter code (V01 ... V09) from your knowledge of environment and ecology.
+Rules
+- Judge by the fact tested. Ecology terms, habitat, niche, population, community, adaptations, ecologists V01; ecosystems, biomes, food chain and web, energy flow, pyramids, productivity, biogeochemical cycles, succession V02; biodiversity, hotspots, endemism, extinction, IUCN, invasive species, in-situ and ex-situ conservation, species status V03; forests, forest cover, social forestry, movements, species-specific conservation projects (tiger, elephant, vulture and similar), forest policy, water conservation V04; named national parks, sanctuaries, biosphere reserves, tiger reserves, Ramsar sites, wetlands, coral reefs, mangroves, where a protected area is V05; any pollution (air, water, soil, noise, radioactive, plastic, e-waste, solid and hazardous waste), eutrophication, biomagnification, standards and treatment technologies V06; climate change, global warming, greenhouse gases, carbon credits and markets, IPCC, UNFCCC and COPs, ozone layer and Montreal Protocol V07; Indian environmental acts, rules, NGT, EIA, international conventions and treaties, environmental organisations V08; sustainable development, SDGs, renewable and non-conventional energy, biofuels, environmental indices and reports, days and themes, anything environmental that fits nowhere else V09.
+- Species-name questions ("which of the following is a mammal found only in ...") go to V03 unless the question is about a named protected area (V05) or a named conservation project (V04).
+- International conventions (Ramsar, CITES, Basel, CBD, Stockholm, Minamata and similar) go to V08 even if the topic is wetlands or wildlife; UNFCCC and climate COPs go to V07.
+- If a question truly fits two chapters choose the one where a student would look first.
+- If a line is not about environment or ecology at all pick the nearest chapter, or V09; write X only when it is clearly unrelated.
+- Output file E\cls\out_<nn>.txt (same nn as the input), one line per input line, same order, exactly: `gid | Vxx` (or `gid | X`), nothing else.
+- Check at the end (python -I, or PowerShell if python fails) that the number of output lines equals the number of input lines. Final reply: one line with the count of lines and how many were X.

@@ -18,6 +18,7 @@ the finished PDFs, or the raw source scans (see [What is not in this repo](#what
 | Geography | 25 | yes | yes |
 | Economy | 15 | yes | yes |
 | General Science | 16 | yes, plus a version with formula-based numerical problems removed | yes (numericals removed) |
+| Environment and Ecology | 9 | yes | yes |
 
 The most recent and most completely documented run is **General Science**. It is the reference implementation
 for everything described in `docs/`.
@@ -36,6 +37,7 @@ for everything described in `docs/`.
 | run or resume the agent work and avoid known traps | [docs/08-operations-and-lessons.md](docs/08-operations-and-lessons.md) |
 | redo a new subject | [docs/09-new-subject-runbook.md](docs/09-new-subject-runbook.md) |
 | see a ledger of known source defects | [docs/10-known-issues.md](docs/10-known-issues.md) |
+| see how the last book (Environment and Ecology) was produced | [docs/11-environment-run.md](docs/11-environment-run.md) |
 
 ## Repository layout
 
