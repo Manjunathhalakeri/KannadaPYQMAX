@@ -1,0 +1,1664 @@
+## C01_01
+G00034 | DROP | garbled stem (says information converted into data; key b reverses the process)
+G00081 | printed b | correct c | the three main components are memory, CPU and I/O; ALU is part of the CPU
+G00127 | printed a | correct b | arrangement of data in a predetermined sequence is sorting, not processing
+G00184 | printed a | correct b | the electronic device that processes data into information is the computer; processor/CPU is only a part
+G00011 | NOTE | count of main parts varies by book; key of 6 followed
+G00035 | NOTE | key answer (c) followed; wording is loose
+G00243 | NOTE | analysis is not a separate major function (input, process, output, storage); key (c) followed
+
+## C01_02
+G10163 | printed c | correct a | whatever is typed, submitted or transmitted to a computer is input, not data
+G08972 | NOTE | option d is the same as c without an IPO stage label; key d followed
+
+## C01_03
+G00265 | NOTE | stem is garbled in source; interpreted as continuous work with same accuracy = Diligence
+
+## C01_04
+G00059 | NOTE | option (d) all of the above is arguable; key answer Battery
+G00063 | NOTE | statement (ii) remote controlled accepted per source (remote updates of kiosks)
+
+## C01_05
+G08991 | DROP | option (d) truncated
+G08992 | DROP | options (b) and (d) garbled/truncated
+G08999 | DROP | all four options are hardware (memory is hardware), no correct option
+G00187 | NOTE | hard drive treated as internal, non-peripheral per key
+G08985 | NOTE | option (b) OCR garbled 'I/O port/ I', restored as I/O port
+
+## C01_06
+G09329 | DROP | option (d) truncated ('personal')
+G00085 | NOTE | option (d) typo '(i)- True' read as (ii); answer unaffected
+
+## C01_07
+G00110 | DROP | all four statements are true, so no 'not true' option exists (printed a is a true statement)
+G00107 | NOTE | cache is sometimes treated as outside the CPU core; key answer c (Instruction Decoder) accepted
+G00111 | NOTE | strictly registers rather than memory; key answer b accepted
+G00121 | NOTE | memory is only loosely a CPU part; the other options are I/O devices so a is the only plausible key
+
+## C01_08
+G00152 | NOTE | control of memory and I/O is strictly the Control Unit (c), but CPU (a) is the printed key and also true
+G00198 | NOTE | stem is OCR-garbled (statement IV 'investment tips'); answer I and III (d) is still determinable
+G00195 | NOTE | 'execute commands' key is ALU (c)
+
+## C01_09
+G00199 | NOTE | arguable wording; key accepted is Register (ALU holds operands in registers/accumulator)
+G00205 | NOTE | key accepted is Instruction Register (microprogrammed control fetch)
+
+## C01_11
+G08691 | printed d | correct c | "Central Pre-Processing Unit" is wrong; CPU = Central Processing Unit, nearest option is (c) Center Processing Unit (US spelling)
+G08698 | NOTE | arguable; exam key is Control Unit although software/OS is the usual user-CPU link
+G09012 | DROP | no definite answer: "More than one of the above" is vague (direct/indirect/immediate), addressing mode usage varies
+G09058 | DROP | option (d) truncated in source; options garbled
+
+## C01_12
+G09213 | DROP | match-the-columns question: list items and options missing/garbled
+G09372 | NOTE | arguable (cache is also on-chip); exam key primary memory
+G00176 | NOTE | Pentium is a microprocessor brand; option (b) Computer Chip is looser, key (d) kept
+
+## C01_13
+G05524 | NOTE | 8044AH is technically an MCS-51 family RUPI part; key says it is not a member, kept key answer b
+G05526 | NOTE | key counts Reset (6 and 7); counting only interrupt sources gives 5 and 6 (b); kept printed a
+
+## C01_14
+G09142 | NOTE | stem had garbled Hindi OCR residue, removed; answer unchanged
+G00141 | NOTE | Frequency also loosely fits; Clock speed is the keyed answer
+
+## C01_15
+G09054 | NOTE | question text lacks the instruction; TELOPS read as TFLOPS and ascending order assumed (key a)
+G09181 | NOTE | stem had OCR garbage ("peelee nw-"), removed
+G00203 | NOTE | PCI slot can also hold graphics cards; AGP is the dedicated graphics slot, key b kept
+
+## C01_16
+G00229 | NOTE | stem is garbled/incomplete; System bus accepted as the intended answer (key b)
+
+## C01_17
+G09095 | NOTE | arguable; motherboard is the accepted key
+G09097 | NOTE | option d is vague; PCI bus accepted
+
+## C01_18
+G09318 | NOTE | garbled OCR text stripped from stem
+G11806 | NOTE | option d truncated in source; completed as 'are lost'
+G12119 | NOTE | option d truncated in source; completed as 'data'
+G12154 | NOTE | option c OCR 'I bits' read as '1 bits'
+G00450 | NOTE | I/O mapped I/O = isolated I/O with separate address space
+
+## C01_19
+G01883 | NOTE | option (d) prints 2x10^9 as "2 ×230" (OCR garble of 10^9); only option about floating point operations, kept d
+G02159 | NOTE | key says d (Connectivity + Hardware); textbook IT is often computers + communication, but kept the printed key
+
+## C02_01
+G09117 | DROP | options (a) and (d) identical, garbled OCR text in stem
+G05482 | NOTE | key Alan Turing accepted; Babbage is usually 'Father of Computer'
+G00271 | NOTE | key EDSAC accepted as first practical stored-program computer
+G00272 | NOTE | ENIAC was decimal and not stored-program; key says Von Neumann architecture, kept
+
+## C02_02
+G00275 | printed d | correct c | question asks for the first corporate/commercial computer, which is UNIVAC I, not ENIAC
+G00303 | NOTE | ENIAC not among options; UNIVAC (first commercial general purpose) is the accepted key
+G01101 | NOTE | options kept in English as printed; statement (ii) false, Macintosh released 1984
+
+## C02_03
+G09121 | DROP | no accepted answer: first computer architecture (von Neumann) was 1945, none of the options fits; year-of-architecture question is ill-defined
+G00286 | printed a | correct b | third generation (16-bit, 80286) addresses 2^24 = 16 MB; 4 GB belongs to 32-bit fourth generation
+G09125 | NOTE | ABC (Atanasoff-Berry) is arguably first electronic digital computer; exam key ENIAC kept
+G09122 | NOTE | Engelbart conceived/built with William English; Engelbart is the exam answer
+G09147 | NOTE | arguable (single-tape machine has one tape); exam key (d) kept
+G12234 | NOTE | source text garbled; option (e) restored as None of the above; answer (b) Turing-Database unaffected
+G00268 | NOTE | key milliseconds for first generation kept
+
+## C02_04
+G00317 | NOTE | 1950s straddles first (1946-58) and second (1955-64) generation; exam key first kept
+G00332 | NOTE | C++/Java are usually fourth generation, COBOL second; exam key third kept
+G00338 | NOTE | several IC advantages true; key reliability kept
+G00346 | NOTE | GaAs key kept (silicon still dominant in practice)
+G00348 | NOTE | options (a) and (c) are identical in source
+G00350 | NOTE | silicon is technically a metalloid; key kept
+G00356 | NOTE | Nvidia designs GPUs and some CPUs/SoCs; key kept
+
+## C02_05
+G00380 | printed c | correct d | first generation computers (ENIAC, UNIVAC) were digital vacuum-tube machines; analog is a separate classification
+
+## C02_06
+G09123 | printed b | correct c | time sharing / multiprogramming OS came with third-generation (IC) computers
+G05495 | NOTE | key accepts Analog as needing no storage device
+G00377 | NOTE | key accepts Hybrid for air traffic/radar control
+
+## C02_08
+G09184 | DROP | option (d) truncated in source; correct order is Desktop < Mini < Mainframe < Super (c) but printed d cannot be verified
+G00036 | DROP | two correct options (Robert Noyce and Jack Kilby both credited with the integrated circuit)
+G09124 | NOTE | stem had OCR junk after the question; removed
+G00026 | NOTE | Turing per exam key; Babbage is usually "father of computer"
+G00145 | NOTE | 5th generation per exam key
+G00278 | NOTE | Fugaku was the top among options (2020-21); later lists differ
+
+## C02_09
+G00419 | NOTE | EKA is called Asia's first/fastest supercomputer by the key; India's first is PARAM 8000
+
+## C02_10
+G09139 | NOTE | arguable (neuromorphic IBM chips mimic brain); printed key b Quantum computer kept
+
+## C03_01
+G00438 | NOTE | stem contains a pasted device table; translated only the actual question
+G00445 | NOTE | tape drive is the only block-type (storage) device among options; others are character devices
+
+## C03_02
+G00493 | NOTE | floppy drive is also a storage device, but key accepts microprocessor as the non-input option
+G00506 | NOTE | digital camera is not strictly a storage device; keyboard is still the odd one per key
+G00525 | NOTE | option (B) text truncated in source ('Terminal with negligible'); completed as 'Terminal with negligible intelligence'
+G00542 | NOTE | arguable (mouse also common); source key is keyboard
+
+## C03_03
+G00606 | NOTE | digital camera is generally an input device; key answer (d) kept as the exam-accepted one
+G00616 | NOTE | touch screen can be both input and output; key treats it as input, answer (d) kept
+
+## C03_04
+G05562 | NOTE | touchscreen is both input and output; as the only input-capable option, (b) kept
+
+## C03_05
+G08729 | DROP | two options not output devices (microphone is input, CD-ROM is storage/input); no single correct option
+G09280 | NOTE | sound card both input and output in reality; exam key says Output
+
+## C03_06
+G09326 | DROP | option (d) truncated/broken text
+G12275 | DROP | stem and options truncated/garbled (OCR), SRC unrelated
+G00448 | printed a | correct b | ASCII (not ANSI) is the code that maps keystrokes to bits
+G00509 | NOTE | serial/parallel keyboard types are a dubious textbook claim; key answer c accepted
+G09339 | NOTE | stem incomplete ("have terminals and"); dumb terminal = monitor + keyboard, answer keyboard
+
+## C03_08
+G09324 | NOTE | Laptop keyboards usually have fewer keys; exam key accepts 100-104 (standard full keyboard)
+G12155 | NOTE | Option (b) had stray OCR word "Input" removed; answer unchanged
+
+## C03_09
+G00559 | NOTE | vague question; CPU is the accepted key (input signals are processed by the CPU)
+G00552 | NOTE | optical mice use LED or laser light; key d accepted
+
+## C03_10
+G08711 | NOTE | standard mouse has minimum two buttons (older Mac mice had one); key b accepted
+G09208 | NOTE | mouse and trackball can also be used for games, but joystick is the exam key c
+G09216 | NOTE | arrows were lost in source; reconstructed as Setting -> Devices -> Mouse -> Cursor speed
+G08710 | NOTE | garbled Hindi text after the stem removed
+G08713 | NOTE | garbled Hindi text after the stem removed
+G08711 | NOTE | none else
+
+## C03_11
+G00485 | printed d | correct a | MICR reads magnetic ink, not light, so it is not an optical input device; only scanner is optical
+G00483 | NOTE | OMR is the usual technology for objective sheets but is not an option; OCR kept as printed key
+
+## C03_12
+G05589 | NOTE | stem is loosely worded; OCR is the only plausible option (others are printing/plotting or cheque tech)
+G08979 | NOTE | OCR option text kept as printed; bar code is the answer
+
+## C03_13
+G09257 | DROP | all four (flatbed, sheet-feed, handheld, drum) are real scanner types; no correct option
+G09261 | printed d | correct b | "Quick Result code" is false (QR = Quick Response); option d text was truncated in source
+G09261 | NOTE | option (d) text truncated in source; completed as "2-D barcode ... machine-readable"; options (c) cleaned of OCR garbage
+G00597 | NOTE | key d accepted (pixel size alone does not decide clarity; resolution does)
+G12310 | NOTE | stem truncated in source ("in the context"); asked as plain RFID full form
+
+## C03_14
+G00629 | DROP | options garbled/ambiguous (a and c both arguably right; printed key d "pixels would pass by" is meaningless)
+G00684 | NOTE | key b (1 audio, 1 video) accepted as the exam answer; modern HDMI carries multiple audio channels
+G05536 | NOTE | textbook (instrumentation) values accepted; real LCD response is ~ms
+G08730 | NOTE | option d truncated in source; completed as diagonal length 25 inches
+
+## C03_15
+G12157 | DROP | stem garbled ("NRU" for CRT), question text unreliable
+G00604 | NOTE | laser printer is also a page printer; key accepts generic Page Printer
+G00652 | NOTE | daisy wheel is also a character printer; key accepts dot matrix
+G00654 | NOTE | "parallel gateway" is OCR/typo for parallel port; answer printer
+
+## C03_16
+G09340 | NOTE | dot matrix print head prints bi-directionally; key answer b
+G05631 | NOTE | inkjet chosen over dot matrix for quality, as key
+
+## C03_17
+G09344 | printed b | correct d | dot matrix and drum are both impact printers; inkjet is not
+G09344 | NOTE | option (d) had garbled Hindi text after it in source; cleaned to "both (a) and (b)"
+G12180 | NOTE | option (d) text was truncated in source ("...allow adjacent"); completed as "...adjacent dots to overlap" per SRC
+G00655 | NOTE | key says flat-bed printer (really a flatbed plotter/large-format printer); only option fitting
+
+## C03_18
+G03929 | printed a | correct c | both Caps Lock and Num Lock are toggle keys
+
+## C04_01
+G00717 | printed d | correct c | statement 4 is false: BIOS is stored in ROM/flash, not DRAM
+G00715 | NOTE | RAM and ROM both random access; key a accepted
+G00724 | NOTE | primary memory not strictly inside CPU chip, but only option fitting; key a
+G00732 | NOTE | cache is also volatile; exam key RAM
+
+## C04_02
+G00811 | NOTE | arguable chip classification; key c accepted
+G00834 | NOTE | CPU is free during DMA transfer; key d accepted
+
+## C04_03
+G00873 | NOTE | Arguable wording; magnetic card (credit/debit/ATM) accepted as small-data storage per source.
+G00874 | NOTE | Platter is a component inside HDD, not a separate storage device; accepted as the odd one out per source key.
+
+## C04_04
+G00945 | NOTE | Option b (hard disk drive) is arguable; exam key is d (disk drive) since disks are inserted in a disk drive.
+G05718 | NOTE | Registers and cache are also directly accessed by CPU; key is primary memory in the primary vs secondary sense.
+
+## C04_06
+G09369 | printed c | correct d | main memory is also called primary storage, internal memory and primary memory, so all three (option d)
+G12121 | DROP | two options arguably correct: instruction interpretation and data processing are both CPU tasks, not memory
+G09358 | NOTE | arguable; latch kept as printed key
+G09363 | NOTE | option (d) was truncated in source; completed as "than HDDs"
+G09526 | NOTE | magnetic tape can exceed a single disk in archival capacity; exam key magnetic disk kept
+G09530 | NOTE | SSD is semiconductor secondary storage today; exam key semiconductor memory kept
+G09534 | NOTE | bytes also plausible; printed key megabytes kept
+G12113 | NOTE | option (d) truncated in source ("than"); completed as "than RAM"
+
+## C04_08
+G08733 | DROP | option (d) text truncated ("converts the internal representation of")
+G08734 | NOTE | OCR garble removed from options (b) and (c); answer unchanged
+G09353 | NOTE | OCR garble removed from option (a)
+G09376 | NOTE | OCR garble removed from stem
+G09512 | NOTE | OCR garble removed from stem; option (a) "EPROM/EPROM" cleaned to EPROM and (b) to ROM
+G00784 | NOTE | strictly PROM is one-time user-programmable (not listed); key answer ROM (mask ROM) accepted
+G00785 | NOTE | semiconductors also arguable; key answer integrated circuits accepted
+
+## C04_09
+G00846 | printed b | correct c | flash costs more per GB than a mechanical drive, so 'much cheaper' is the false statement (the SRC itself says flash is more expensive)
+G00803 | NOTE | both (a) and (d) are arguable; EPROM is random access, sequential access is clearly false, kept printed d
+
+## C04_10
+G00729 | printed a | correct b | time between starting one memory operation and starting the next is cycle time; access time is only command-to-data delay
+G09391 | NOTE | ROM is an IC chip made of semiconductors; exam key d (Integrated circuits) kept
+G00764 | NOTE | stem describes cache; only RAM among the options is a storage form, key c kept
+
+## C04_11
+G08744 | NOTE | stem had garbled Hindi text after the English; removed in Kannada stem, answer RAM (SRAM) unchanged
+
+## C04_12
+G09351 | DROP | statements 1-4 missing from stem, only "Cache memory is non-volatile" with numeric options; unanswerable
+G00890 | NOTE | stem garbled; read as inner-track density vs outermost-track density, answer "more than"
+G00900 | NOTE | access time = seek + latency (transfer time often added); key accepted b
+G00911 | NOTE | actuator belongs to hard disk drive; key accepted a
+
+## C04_13
+G00917 | DROP | no correct option: a Zip drive is a removable magnetic disk drive, not CD/DVD (key b is wrong)
+G00925 | NOTE | poorly framed; among the given options only the floppy disk is a storage device, key (c) accepted
+G00929 | NOTE | arguable (floppy disk also fits); key (d) Portable followed
+
+## C04_14
+G12264 | DROP | options garbled/truncated and SRC unrelated
+G00920 | DROP | question text corrupted ("hardness"), intended answer (pits) not clearly among options
+G00884 | NOTE | options (a) and (c) both plausible; key (c) install software followed
+
+## C04_15
+G00937 | printed d | correct c | 4026 MB = about 3.93 GB; smallest sufficient capacity is 6 GB (10 GB also fits but is not the minimum)
+G00943 | NOTE | printed d kept
+
+## C04_16
+G05855 | NOTE | source options were letters A-D; rewritten as the value options, answer 1.44 MB unchanged
+G09448 | NOTE | "SD disk" taken as DVD; 17 GB is the maximum DVD capacity
+G12259 | NOTE | options garbled in source; (B) and (D) reconstructed, answer unaffected
+G00954 | NOTE | superscripts lost in source options; 222 means 2^22
+G00169 | NOTE | key accepted as printed
+
+## C04_17
+G00960 | NOTE | source options garbled (items a-e merged with the order options and an (E) "Question not attempt"); reconstructed with items on a separate line, key (B) b a c e d.
+
+## C04_18
+G01009 | NOTE | source options "216/1030/830/230 bytes" read as 2^16, 10^30, 8^30, 2^30 (superscripts lost in OCR); key (D).
+G01023 | NOTE | source option (a) "213 bit" is OCR of 2^23 (1 MB = 2^23 bits); written as 2^23 so only (b) is incorrect.
+G01223 | NOTE | arguable; BIOS POST tests RAM, exam key is BIOS.
+G01894 | NOTE | memory is measured in bits/bytes; other options are electrical units, key (a).
+G01896 | NOTE | stem garbled in source; reworded as 'method of expressing position of data in memory', key Address.
+
+## C04_19
+G05856 | NOTE | option texts are only the codes A/B/D/C; kept as printed, answer A
+G05859 | NOTE | option texts are only the codes C/A/B/D; kept as printed, answer D (Terabyte)
+
+## C04_20
+G08747 | NOTE | option (d) truncated in source (completed with Kilo Byte); 'Xeta' read as Zetta; answer unaffected
+G08751 | NOTE | option (d) truncated in source; 'Xeta' read as Zetta; answer unaffected
+G09477 | NOTE | list labels garbled in source (a,d,c,d,e,f); read as a-f in order Yotta..Mega
+
+## C05_01
+G01037 | NOTE | options (a) system software also arguable; key accepted: operating system
+G01076 | NOTE | option (b) 'None of these' is distractor; excess power supply is the intended non-cause
+
+## C05_02
+G01255 | printed d | correct c | multiple users at the same time is the definition of a time sharing system; multitasking is one user running many tasks
+G01205 | NOTE | iOS is the odd one (proprietary); OpenBSD is Unix-like not Linux-based, but key accepted
+G01209 | NOTE | Kaspersky is antivirus (utility/application), not an OS
+
+## C05_04
+G08779 | NOTE | OCR noise removed from options; option (d) is an incomplete phrase in source, (b) is the only correct statement
+G08783 | NOTE | OCR noise in stem removed ("examples of ______ software")
+G09597 | NOTE | (b) System software is a category; exam key is Operating system (a)
+G09631 | NOTE | OCR noise removed from option (a); only (b) is false (loadable kernel modules exist)
+G09559 | NOTE | MySQL treated as application-level software per key; Linux is the OS
+
+## C05_05
+G09752 | NOTE | garbled OCR text at end of stem removed; answer d unchanged
+G09775 | NOTE | garbled OCR text at end of stem removed
+G11932 | NOTE | garbled OCR text at end of stem removed
+
+## C05_06
+G01393 | NOTE | key says (a) all of these; BIOS is strictly firmware, but exam key accepted
+
+## C05_07
+G01090 | printed c | correct b | only iv (translating source code) is not an OS function; i, ii, iii are OS functions
+G01339 | printed a | correct d | interpreter does not create an object file (compiler does); option a describes an interpreter correctly
+G01342 | printed a | correct b | compiler output is object code; source code is the input
+
+## C05_08
+G01059 | DROP | Windows XP and Linux Mint both use a GUI (two correct options)
+G09549 | NOTE | key: loader is the system program kept resident in main memory
+
+## C05_10
+G09569 | DROP | option (d) truncated and option (b) garbled; question unusable
+G09639 | NOTE | option (b) text had a duplicated typo in brackets, cleaned to "Windows NT; Android"
+G09563 | NOTE | question wording ambiguous (GUI also runs programs); keyed answer CLI kept
+
+## C05_11
+G09739 | printed a | correct d | TextEdit is the macOS (Macintosh) text editor; Windows has Notepad/WordPad
+G12209 | DROP | option (d) text truncated ("provides an")
+G09737 | NOTE | supercomputers mostly run Linux/UNIX variants, but exam key accepts Web Servers
+G09751 | NOTE | networking is arguably an OS service; exam key treats it as the non-core function
+
+## C05_12
+G01248 | NOTE | two processors is strictly multiprocessing; key accepts Parallel processing
+G01286 | NOTE | option text garbled in source (a) "(i) and (ii) with" and (d) trailing "NVS Junior Secretariat Assistant"; cleaned to "Both (i) and (ii)" and "Neither (i) nor (ii)"
+
+## C05_13
+G01356 | NOTE | Notepad is a basic text editor; exam key treats it as word-processing, so (c) accepted
+G06320 | NOTE | Windows 7 also supports multiple accounts, but exam key is Unix
+
+## C05_14
+G11112 | printed a | correct b | "concurrently" means multiprogramming (CPU shared); multiprocessing means multiple CPUs in parallel
+G12211 | NOTE | option (d) text is truncated in source; answer (c) unaffected
+
+## C05_15
+G12243 | NOTE | stem OCR garbled ("Read"/"kt"), restored as Ready-state question; options cleaned
+G12298 | NOTE | options (b)/(c) odd and (e) OCR-garbled; cleaned (e) to None of the above; answer preemptive
+G06131 | NOTE | BIOS/bootloader accepted as the key answer
+
+## C05_16
+G09746 | NOTE | stem OCR typo ("is" for "if") and noise fixed
+G01096 | NOTE | options (a) and (d) identical in source; answer (b) unaffected
+G01047 | NOTE | option (b) source typo ("multiple" without noun) kept
+
+## C05_17
+G01138 | NOTE | MS-DOS historically shipped on floppy; exam key (a) hard disk kept
+
+## C05_18
+G01179 | NOTE | statement (ii) overstated in reality, but exam key (b) Neither kept
+
+## C05_20
+G01290 | NOTE | Palm OS key says single-user/single-tasking (c); Palm OS actually had limited cooperative multitasking, answered per exam key.
+G01296 | NOTE | "Windows 2007" does not exist; answered per key (Unix multiuser, Windows single-user).
+
+## C05_21
+G01370 | NOTE | option (b) Text editor accepted (Notepad is the text editor); other options are not editors
+
+## C05_22
+G06325 | NOTE | stem had stray text 'RRB NTPC CBT 2021(13 Mar 2021 Shift 1)' prefixed; removed
+G08757 | NOTE | garbled OCR 'veneR nw?' removed from stem
+G08758 | NOTE | garbled OCR 'GoenjCe veneR nw?' removed from stem
+G08760 | NOTE | option (d) 'MS Tcams' read as MS Teams
+G08762 | NOTE | garbled OCR 'GoenjCe veneR nw?' removed from stem
+
+## C05_23
+G09588 | NOTE | all names are technically valid 8.3 names; key treats the non-standard .btt extension as invalid
+G09618 | NOTE | stem garbled in source; read as 'which is NOT a Linux distribution' (Honeycomb is an Android release)
+G08769 | NOTE | Ubuntu Touch exists but Android is the standard key
+
+## C05_24
+G09778 | printed c | correct d | Programs are part of UNIX (kernel, shell, programs); Linux is a separate OS
+G00324 | NOTE | printed d is correct (SRC text says (b) but railway reservation is option d)
+G00190 | NOTE | option wording garbled in source; cleaned to 'Critical section problem, process synchronization'
+G01055 | NOTE | key: freeware = source code not available
+
+## C05_26
+G03397 | printed d | correct c | OS hides hardware details from the user, not software
+G09564 | DROP | option (d) truncated and printed key (a) disagrees with the best definition (c)
+G09482 | NOTE | OCR noise 'helee' removed from options (a) and (b)
+G09514 | NOTE | OCR noise removed from option (d)
+G09575 | NOTE | stem garbled ('Debug IOS term denoting'); read as 'Debug term denotes'
+G09748 | NOTE | key accepted: instant messaging and Google toolbar as freeware examples
+G09757 | NOTE | OCR noise removed from stem; freeware accepted as per key (source code not available)
+
+## C05_27
+G11981 | printed c | correct d | TLB can be fully associative (b) or set-associative (c), so more than one is correct
+G12133 | DROP | option (d) text truncated
+
+## C06_01
+G01489 | printed a | correct b | (a) is a true statement; the diamond is for decisions, so (b) with the garbled "restricted stories" is the wrong statement
+G01497 | DROP | symbol image missing; question cannot be answered in words
+
+## C06_02
+G09785 | NOTE | stray text "peelee nw?" removed from stem
+G09797 | NOTE | arguable between programming language and syntax; key answer programming language kept
+G01512 | NOTE | option (c) truncated in source; key answer kept
+
+## C06_03
+G01584 | printed c | correct d | stream of bits is machine language, not high level language
+
+## C06_04
+G09842 | printed d | correct a | machine language is written in binary code
+G09846 | DROP | option (d) truncated and options (a)/(b) garbled
+G09843 | NOTE | stem garbled in source; reconstructed as "Machine language is -"
+G09868 | NOTE | stem truncated ("Ada, BASIC and C"); same as G01539
+G10159 | NOTE | key says Syntax; Programming language arguable, kept Syntax
+
+## C06_05
+G11821 | DROP | stem truncated ("which statement is NOT true" with no subject)
+G01458 | NOTE | C++ is the accepted key although Java/C#/Python are also used for games
+G01523 | NOTE | functional languages are declarative, key treats them as non-procedural
+G01536 | NOTE | options (a) was garbled in source; reconstructed as (i)-(c),(ii)-(b),(iii)-(a); answer unchanged
+G01588 | NOTE | "first programming language" accepted as FORTRAN (first high-level language)
+G01591 | NOTE | options (a) and (c) are identical in source; answer unaffected
+G01598 | NOTE | Python as odd one (interpreted vs compiled) is the accepted key
+G01614 | NOTE | COBOL was designed by a CODASYL committee; Grace Hopper is the accepted key
+
+## C06_06
+G01637 | DROP | stem "Which of the following language is basic?" is unclear/ambiguous
+G01620 | NOTE | C++ work began 1979, name 1983; "early 1980" accepted
+G01759 | NOTE | Java uses compiler (to bytecode) and JVM interpreter; option FORTRON corrected to FORTRAN
+
+## C06_07
+G09795 | NOTE | garbled OCR text in stem removed; PASCAL taken as the key
+G06010 | NOTE | key Java (Kotlin preferred since 2019, but Java still official)
+G01786 | NOTE | Short Code (1949) as per key
+
+## C06_08
+G01450 | NOTE | key d (inline speeds up and, per source, reduces code size); code size can actually grow, but exam key followed
+G01466 | NOTE | else-if also selects among many, but switch is the exam answer
+G01471 | NOTE | arguable; key Properties followed
+G01448 | NOTE | Derivation = inheritance (Inheritance not among options)
+
+## C06_09
+G01664 | DROP | 'public' and 'breakit' are both not C keywords (two correct options)
+G01619 | NOTE | key says character output (actually console output); followed key
+G01651 | NOTE | 'Void' capitalised; only option resembling a keyword
+G01660 | NOTE | key (b) treats both statements as true; (i) is arguable
+G01663 | NOTE | 'size_of' is written for sizeof; only sensible option
+
+## C06_10
+G01680 | DROP | statement (ii) "i" is garbled (i[num] lost in OCR); as printed it is not equivalent
+G01665 | NOTE | logical NOT is "!"; only option containing it is "! =" (not-equal); followed key
+G01684 | NOTE | i undeclared in snippet so key says syntax error; if declared int output would be 7
+
+## C06_11
+G01720 | NOTE | printed stem had printf(..., 2) with 2[array2] lost by OCR; restored as 2[array2] to match answer 3, 0
+G01724 | NOTE | printed stem had printf("%d", 2) with 2[array] lost by OCR; restored as 2[array] to match answer 4
+G01722 | NOTE | statement (ii) is arguable; kept key answer (b)
+G01704 | NOTE | const size = 10 is legacy implicit-int; exam key (a) kept
+G01703 | NOTE | options (b) and (c) are identical in source
+
+## C06_12
+G09882 | DROP | statements 1, 2, 3 are missing from the stem (truncated); options refer to them
+G09885 | DROP | statements (a) and (b) are both true for C++ (const member functions, static plus dynamic_cast), so key (a) is ambiguous
+G09793 | NOTE | OCR junk text removed from stem and option (c)
+G09801 | NOTE | OCR junk text removed from stem
+G09808 | NOTE | OCR junk removed; key (b) power(X, Y) kept
+G09878 | NOTE | Turbo C++ key: Ctrl+F9 compiles and runs
+
+## C06_13
+G09906 | printed c | correct d | unnamed C++ class cannot have a user-declared constructor or destructor (both named after class), so b and c both hold
+G01418 | DROP | question code garbled (empty Series vs 100,200,300 mismatch) and options truncated/garbled; no consistent correct option
+G01419 | NOTE | option (c) printed as 'Print' (capital P) in source, treated as OCR typo for print; also option (b) is 21//2
+
+## C06_14
+G01464 | NOTE | Java was developed by Sun and later open-sourced as OpenJDK (2006-07); exam key accepts both statements true
+G01546 | NOTE | print(*fname + "Refsnes") unpacks the whole concatenated string, giving spaced characters; kept as (a)
+
+## C06_15
+G01551 | NOTE | array literal was garbled in the source (array(, ])); reconstructed as [[1, 2, 3], [4, 2, 5]] from the header, which matches the SRC output
+
+## C06_16
+G01605 | DROP | option texts garbled (the real term is "widening conversion"; "mass conversion" is a mistranslation), no option is correct as printed
+G01639 | NOTE | option (a) has a stray "@" from OCR; kept as printed since PHP // comment is the intended key
+
+## C06_17
+G01731 | DROP | options (c) and (d) are identical, both correct (Virtual Reality Mark Up Language)
+G01748 | NOTE | "All of these" accepted as printed; (b), (c), (d) are each true differences
+
+## C06_18
+G09806 | DROP | options (c) and (d) identical (both ___name___), garbled options (a)/(b)
+G09799 | NOTE | PHP natsort()/natcasesort(); only natcasesort() exists among options, key (a) accepted
+G09800 | NOTE | weak/ambiguous question; printed key (b) kept as exam answer
+G09948 | NOTE | option (d) truncated in source; (c) is the false statement
+G09953 | NOTE | real syntax is DataFrame(data, index, columns, dtype, copy); (a) is only option with columns, garbled text kept
+
+## C06_19
+G01410 | DROP | stem garbled (merged with explanation of another question); options contain stray text
+G09956 | NOTE | key read; pickle.load also reads binary files but read() on a file opened in rb is the accepted answer
+G12271 | NOTE | OCR-damaged option text restored (securit, inde endent, None Of the); answer d unchanged
+G01699 | NOTE | is_array is std::is_array (type trait) in C++; key (a) accepted
+G01700 | NOTE | two types (single and multi-dimensional) per key; arguable
+
+## C06_20
+G09838 | NOTE | correct infix is (A-B+C) $ (D+E-F); option b matches when brackets are ignored, key accepted
+G01711 | NOTE | front = -1 for underflow per key (array queue convention)
+
+## C06_21
+G11967 | DROP | no option is correct: preorder, inorder and postorder are all binary tree techniques, so "more than one" cannot hold
+G11830 | NOTE | omega automaton chosen as the one without probabilistic acceptance (per printed key)
+
+## C06_22
+G12012 | NOTE | simple insertion count gives 6 comparisons; the printed key (10) is followed as the exam-accepted answer
+G12006 | NOTE | amortized O(1), worst case O(n); key option (c) accepted
+G12143 | NOTE | option (b) in source text is truncated; completed with the standard assertion-reason wording
+
+## C06_23
+G01821 | NOTE | Cosmos (Azure Cosmos DB) is arguably a DBMS; accepted key answer is d
+G01830 | DROP | stem truncated/garbled ('....Required data, inconsistencies...')
+G01842 | DROP | ER diagram figure not available; cannot be answered in words
+
+## C06_24
+G01860 | printed a | correct d | table is a logical structure; the page is the fundamental unit of physical storage
+G01879 | printed d | correct a | (d) is true (a deleted key value can be reused); (a) 'can never be modified' is the false statement
+G01872 | NOTE | candidate key also fits the wording; kept exam key primary key (d)
+G08882 | NOTE | stem had OCR junk 'GoenjCe nw?' removed
+
+## C06_25
+G09743 | NOTE | stem partly garbled by OCR; reconstructed as 'DBMS helps to achieve ...'; answer (d) kept
+G10076 | NOTE | redundancy leads to inconsistency and hence integrity problems; key answer (a) kept
+G10094 | NOTE | filing-cabinet/folder analogy accepted as hierarchical by the key; (c) kept
+
+## C06_26
+G10140 | DROP | match-the-list question truncated: only item D of list I shown, lists and codes missing
+G11962 | NOTE | stem has OCR noise in options; option (a) covers both effects
+G01281 | NOTE | key answer (b) assembly kept; C is machine independent
+
+## C06_28
+G04396 | printed c | correct a | records of customers/inventory/payroll belong in a database file; worksheet is not the database answer
+G05238 | printed c | correct a | Matplotlib default first colour is blue (#1f77b4, C0), not black
+G10096 | NOTE | 3NF accepted as adequate for normal RDBMS design
+G10099 | NOTE | 2NF removes partial dependency (full functional dependence on key)
+
+## C06_29
+G10124 | NOTE | key 4NF accepted (textbook wording: 4NF relation represents one entity)
+G11501 | NOTE | 50 per exam key (older Access default; Access 2007+ Short Text default is 255)
+G12029 | DROP | option (b) garbled by OCR ('Both (a) and (d) (a) Deewj (d)'); options unusable
+
+## C07_01
+G01937 | NOTE | Decimal is odd one out (base 10 is not a power of 2; binary/octal/hex are); exam key accepted.
+
+## C07_02
+G02023 | printed b | correct a | octal base 8 > binary base 2, so octal needs fewer digits (1 octal digit = 3 bits)
+G01948 | NOTE | Programs run as binary machine code; exam key accepts Binary though source code is written in high-level languages
+G08756 | DROP | stem garbled (OCR noise) and option (d) truncated
+
+## C07_04
+G01988 | NOTE | stem was garbled in input; reconstructed as (X567)8 + (2YX5)8 = (71YX)8 from SRC, verified X=4, Y=3
+G01992 | NOTE | superscripts lost in input; read as 16^3 x 9 + 16^2 x 7 + 16 x 5 + 3 = 38739 = (9753)16, nine 1s
+
+## C07_07
+G01919 | NOTE | key EBCDIC (fixed 8-bit code) kept; ASCII is 7-bit standard and option (e) ACSII is a misspelling
+G05885 | NOTE | key 8 bits (one byte per character in memory) kept; standard ASCII itself is 7-bit
+G05909 | NOTE | key 33 (codes 0-31 plus DEL 127) kept
+G01910 | NOTE | stem had trailing '/' and awkward wording; translated by sense
+
+## C07_08
+G09322 | printed c | correct b | all characters a device can use form its character set; 'keyboard character' is not the term
+G10178 | NOTE | stem had OCR garbage 'peeleer nw~' removed; EBCDIC is 8-bit
+
+## C07_09
+G02064 | DROP | options (b) and (d) are identical (both "negative OR"), so two correct options
+G02092 | DROP | truth table missing and options garbled
+G05875 | DROP | logic circuit diagram missing; cannot be answered in words
+
+## C07_10
+G05876 | DROP | circuit diagram/truth table missing; cannot be answered in words
+G05877 | DROP | logic circuit diagram missing
+G05882 | DROP | logic gate diagram missing
+G01994 | printed c | correct b | AB+AB'+A'C+AC = A + C, so it is independent of B (the source explanation itself concludes B)
+
+## C07_11
+G02090 | printed b | correct d | BCD valid range is 0000-1001; 1010-1111 are the invalid/restricted (don't care) codes; option b wrongly includes 1010 as valid
+G02094 | DROP | question and options garbled by OCR (expression and options unreadable)
+G10288 | DROP | option (b) garbled (OCR), answer between a and d unclear
+
+## C07_12
+G10292 | NOTE | XOR symbol lost in source text; assumed (+) circle XOR
+G10298 | NOTE | quad gives a product term; accepted printed key
+G02059 | NOTE | AND+NOT (or OR+NOT) alone can also build XOR; accepted exam key (c)
+
+## C08_01
+G02140 | printed c | correct b | RS-232C async frame has 1 start bit, optional parity and 1/1.5/2 stop bits; start-bit 2 in (c) is wrong
+G02200 | NOTE | baud is strictly signalling rate; exam accepts (d) data transfer rate
+G02201 | NOTE | Modbus spec default 19200 (8E1), 9600 also common; key answer 19200
+
+## C08_02
+G02501 | DROP | printed key (a) contradicts SRC (b); question about "not true with data conversion" is vague and ambiguous
+G10304 | DROP | slots are grouped into frames in TDM, not divided into them; question/key unreliable
+G02110 | NOTE | EDGE is strictly 2G/2.75G; UMTS/FDD/TDD are 3G; exam key 3G
+G02121 | NOTE | Wireless Fidelity is the popular expansion (not official); key accepted
+G11993 | NOTE | stem has garbled Hindi text; residual error rate is the standard QoS term
+
+## C08_03
+G02503 | printed a | correct d | signal attenuation, multipath fading and absorption all degrade wireless quality; only "Combination" is not an impairment
+G02240 | NOTE | 10Base5 thick coax is usually RG-8; RG-11 is the key's accepted option, RG-58 and Thinnet belong to 10Base2
+G02303 | NOTE | satellite also uses radio/microwave waves; key accepts wifi
+G02513 | NOTE | electromagnetic waves is also loosely true; key accepts Radio Frequency
+G02509 | NOTE | option (c) text garbled in source; reconstructed as line-of-sight needed for Bluetooth only
+
+## C08_04
+G11930 | printed b | correct c | physical dimensions (bulk) is not an advantage; coax's advantage over twisted pair is longer distance and bandwidth
+G10314 | NOTE | Bluetooth 5.0 LE max 2 Mbps (Classic EDR 3 Mbps); key accepts 2 Mbps
+G02153 | NOTE | key accepts all three as short-range (UPSC 2022)
+
+## C08_05
+G02304 | NOTE | arguable; key answer (a) consume/terminate the data accepted (nodes are endpoints)
+
+## C08_07
+G02368 | NOTE | stem says "number of keys" but means links/lines; n(n-1)/2 is correct
+G02371 | NOTE | ring is the accepted answer; bus fails only on cable break
+
+## C08_09
+G10381 | DROP | hub and switch both join multiple computers within one LAN (two correct options)
+G10363 | NOTE | options c and d garbled/truncated in source; reconstructed, answer a unaffected
+G10427 | NOTE | switch is the standard LAN device; router/bridge also have roles but exam key is switch
+G10436 | NOTE | airport network as MAN per exam key (could be argued LAN)
+G12281 | NOTE | option b truncated in source; completed with standard wording; reason false (mesh uses multiple nodes)
+G02162 | NOTE | obscure question; exam key Terminal Access Point accepted
+
+## C08_10
+G02217 | NOTE | vague question; Gateway accepted per exam key
+G02243 | NOTE | router is layer 3 per key; layer-3 switches exist but plain switch is layer 2
+
+## C08_11
+G10426 | NOTE | options (a)/(b) had stray trailing slashes and (c) had garbled OCR tail; cleaned to the evident text, answer b unchanged
+G02147 | NOTE | Gopher, Archie, FTP are also internet services; key answer Telnet (communication service) accepted
+
+## C08_12
+G02254 | DROP | stem and options truncated (option b "Ap", d "Se")
+G02255 | DROP | stem and options truncated (b "Ph", d "Da")
+G02257 | DROP | stem and options truncated, option (b) missing
+G02258 | DROP | stem truncated and tail of option text merged with exam names
+G02259 | DROP | options (b) and (d) missing/truncated
+G02264 | DROP | option (d) text missing (answer 7 not shown)
+G02261 | printed b | correct d | end-to-end error detection and correction is done by the Transport layer; Data Link layer is only hop-to-hop
+G02167 | NOTE | option (d) is loosely true too; key answer (b) as the specific purpose of ping
+G02266 | NOTE | key answer Transmission Control Protocol (only protocol among the options)
+
+## C08_13
+G02339 | NOTE | options (a)-(c) of source were garbled; reconstructed from the pattern, key (b) unaffected
+
+## C08_14
+G10353 | DROP | stem garbled ('peelee nw'); options a, b and c are all true descriptions of RTSP, so d is arguable against printed b
+G10337 | NOTE | HTTP is stateless (key b); option c is also loosely true but statefulness is the intended classification
+
+## C08_15
+G02218 | printed d | correct b | MAC address is 6 bytes; first 3 bytes (OUI) identify the manufacturer, not 5
+G02172 | NOTE | key says both statements correct; kept as printed
+G02190 | NOTE | option d (five layers incl. hardware) accepted per source key; standard TCP/IP model has 4 layers
+
+## C08_16
+G02251 | DROP | truncated stem and garbled options (option d contaminated with exam tags, duplicate IP option)
+
+## C08_17
+G08558 | NOTE | Key follows the standard 4-layer TCP/IP model (Physical not a layer); G10825 uses the 5-layer textbook model
+G10825 | NOTE | 5-layer textbook model accepted because 4 is not among the options; standard model has 4 layers
+
+## C08_18
+G12086 | NOTE | option (d) truncated in source; completed as 'in the network'; answer unaffected
+G12090 | NOTE | option (d) truncated in source; completed as 'between networks'; answer unaffected
+G12093 | NOTE | option (d) truncated in source; completed; stray unrelated text in SRC ignored
+G12166 | NOTE | stem truncated in source; restored as lowest common denominator protocol; answer unaffected
+G02099 | NOTE | stem was merged with unrelated broadband text; cleaned to the residual error rate question
+G02133 | NOTE | key option (c) accepted as printed; statement questions on Wi-Fi vs broadband are arguable
+G02112 | NOTE | stem loosely worded (DSL is the accepted answer)
+
+## C08_19
+G02468 | NOTE | key treats dial-up as more secure and cheaper than broadband, so only statement 1 is accepted
+G02480 | NOTE | "level one connection" for a leased line is the exam key; non-standard terminology
+
+## C08_20
+G01810 | NOTE | statement 2 is vague; exam key accepts only 1 and 2 as false
+
+## C08_21
+G02256 | DROP | options truncated/garbled ((b) "S", (d) "A UPPCL JE"); stem incomplete
+G02377 | printed a | correct d | ability to add users easily is scalability, not security
+G02308 | NOTE | option (b) is also literally true, but the exam key is (d) Ethernet
+
+## C08_23
+G03103 | NOTE | key says Frame (link-layer unit); TCP segment and IP datagram are alternatives in other books
+G03123 | NOTE | 5-layer TCP/IP per key; 4-layer model also in books, 4 not offered
+G05340 | NOTE | stem lacks final question; interpreted as 4G speed, key (c) matches ITU IMT-Advanced
+
+## C08_24
+G05376 | NOTE | stem garbled; answer NFS accepted per key
+G08449 | NOTE | Accuracy not a standard secure-communication property; only P per key
+
+## C08_25
+G10336 | DROP | option (d) truncated
+G10466 | DROP | broken question (numbered statements missing)
+G12163 | DROP | option (d) truncated
+G12277 | DROP | option (a) truncated and option (d)/(e) garbled
+G10467 | NOTE | RSA is asymmetric (uses both keys); exam key is public key
+G12164 | NOTE | option (d) had stray OCR text appended; cleaned to FTP
+
+## C09_01
+G02554 | NOTE | option (d) 'all the above' is arguable; key (b) ARPANET defence network accepted
+G02580 | NOTE | stem had a trailing source tag removed; header had no tags so Model used
+G02590 | NOTE | key answer China per 2021 data
+
+## C09_02
+G02985 | NOTE | modem brings internet in, router distributes; printed (a) accepted
+
+## C09_03
+G02991 | NOTE | key accepted is World Wide Web (common usage); Cyber space is arguable
+G07990 | NOTE | Mozilla 1.0 released 2002 (Mozilla Foundation formed 2003); key 2002 used
+
+## C09_04
+G08854 | DROP | option (d) text truncated, answer option unusable
+G12253 | DROP | question stem truncated
+G08809 | NOTE | option (d) truncated in source (a true distractor); answer (b) unaffected
+G08433 | NOTE | WWW built 1990 (proposed 1989, public 1991); 1990 is the only fitting option
+
+## C09_05
+G02957 | NOTE | arguable (website vs internet address); exam key (a) Website kept
+G02751 | NOTE | option (d) in source is garbled "(ii) True, (ii) False"; kept as printed; key (a) correct
+
+## C09_06
+G03054 | NOTE | source had a fifth option (e) None of these not preserved; (b) Web Site Address is arguable; SBI key (a) URL kept
+G03051 | NOTE | header tags truncated in source ("MPPCS (J) 20"); trailing fragment dropped
+
+## C09_09
+G03161 | NOTE | question says 'byte' but means bit; answer 1 (class A prefix 0)
+G03165 | NOTE | question says 'bits'; class C prefix 110 = 3 bits
+G03166 | NOTE | statement (i) taken as true (IP address is made of bits); (ii) is false
+
+## C09_11
+G08817 | DROP | option (c) garbled and option (d) truncated
+G10643 | DROP | stem and URL truncated/garbled
+G10732 | NOTE | stem garbled in source; reconstructed as "...forms the World Wide Web"
+
+## C09_12
+G10867 | DROP | stem garbled/unreadable
+G10967 | DROP | options truncated and garbled
+G02566 | DROP | icon (figure) question
+G12251 | printed d | correct e | DNS translates domain names to IP addresses, not IP to names; (a)-(d) all false so none of the above
+G10962 | NOTE | key answer 3 parts (request line, headers, body)
+G02532 | NOTE | key answer per exam (Ctrl+A then Print); Ctrl+P is the usual shortcut
+
+## C09_13
+G02608 | NOTE | Yandex is chiefly a search engine (it also has a Yandex Browser); key answer (c)
+G02637 | NOTE | list of saved URLs for quick access = Bookmarks per key; History is auto record
+
+## C09_15
+G02707 | NOTE | Edge is also cross-platform today but no option gives (i) and (ii); key accepted as Only (i)
+G02697 | NOTE | option (d) text had stray exam-name text appended; cleaned to System Software
+G02698 | NOTE | option (d) text had stray exam-name text appended; cleaned to MacOS
+
+## C09_16
+G02731 | DROP | no option correctly describes Chrome bookmarks bar (Menu > Bookmarks and lists > Show bookmarks bar); options garbled
+G02717 | NOTE | WorldWideWeb (1990-91) is the oldest browser; printed key accepted
+
+## C09_17
+G02748 | NOTE | fastest browser is arguable (Brave/Opera/Edge also fast); kept key answer Chrome
+G03018 | NOTE | option text misspelt DuckDuckDo in source; kept as printed
+
+## C09_18
+G07994 | NOTE | stray exam-name text at start of stem removed
+
+## C09_19
+G08087 | NOTE | Print to file (c) is also loosely possible, but the exam key and modern browsers use Save as PDF.
+
+## C09_21
+G08812 | DROP | option (d) text truncated
+G10576 | DROP | question and options garbled by OCR
+G10587 | DROP | match-the-columns text broken, options unusable
+G10591 | DROP | stem garbled by OCR
+
+## C09_22
+G10982 | DROP | two options (reload, refresh) both acceptable; poorly worded
+G12291 | DROP | stem truncated by OCR (duplicate of G12194)
+G10971 | NOTE | exam key Mosaic (Erwise/ViolaWWW were earlier GUI browsers but Mosaic is the accepted answer)
+G10983 | NOTE | exam key Mosaic
+
+## C09_23
+G02673 | DROP | both (a) Opera and (c) Chrome are browsers, not search engines: two correct options
+G02706 | NOTE | question words are swapped (country/founders) but option (b) is the only correct pair
+G02714 | NOTE | tilde operator is the exam key; Google has since discontinued it
+
+## C09_24
+G08058 | NOTE | order Google > Bing > Yandex > Yahoo as per exam key (global share varies slightly by source and year)
+
+## C09_26
+G02519 | NOTE | Reply fills "To" with original sender and "From" with own address; key (a) accepted
+
+## C09_27
+G02765 | NOTE | option (b) "email, yahoo" is a typo for Gmail, Yahoo; kept as printed
+G02770 | NOTE | Tools -> Account Settings is the older Outlook path (newer: File); key answer b
+G02773 | NOTE | options were garbled in source; reconstructed as statements 1, 2 with options Only 1 / Both / Only 2 / Neither
+G02783 | NOTE | "Replay to all" treated as typo for Reply to all
+
+## C09_28
+G02809 | printed d | correct b | Bcc recipients can see To and Cc addresses; To/Cc recipients cannot see Bcc, so (d) is false and (b) is true
+G02790 | NOTE | option (d) "Deleted" kept as printed; Trash is the 30-day folder
+
+## C09_29
+G02820 | DROP | two options arguably invalid (email.@ trailing dot and dash-only local part with en-dashes); printed key d is unreliable
+G02835 | NOTE | stem typo: 'copy to B' read as E (E is the BCC recipient); answer E
+G02840 | NOTE | technically example.com is the domain and .com the TLD; exam key d accepted
+G02843 | NOTE | all options negatively worded; only d is acceptable (a, b, c contradict Gmail label behaviour)
+
+## C09_30
+G02849 | printed c | correct a | stem lists incorrect statements; name is followed (not preceded) by @ and domain follows (not precedes) @, so both statements are incorrect
+G02853 | NOTE | RFC allows hyphen; exam key c accepted (Gmail usernames do not allow hyphens)
+G02875 | NOTE | Gmail operator is older_than:2d (underscore); source explanation text says older-than but key a is correct
+
+## C09_31
+G02887 | NOTE | option (b) is awkwardly worded but is the only description of an attachment
+G02897 | NOTE | fax is traditionally analog, email digital; key accepts both
+
+## C09_32
+G02899 | NOTE | obscure service-specific fact; follows source key (30 days)
+G02911 | NOTE | option (a) abc-def@gmail.com is also technically valid; exam key is (d)
+G02915 | NOTE | only 'To' is required in standard clients; follows key
+G02920 | NOTE | POP gives single mailbox, IMAP multiple folders; follows key
+
+## C09_33
+G03040 | NOTE | options garbled in source (statement labels (a),(b) merged into options); reconstructed as four options; hyphen in Gmail ID is not actually allowed but generic key accepts both statements
+
+## C09_34
+G03148 | NOTE | UDP is a transport-layer protocol, not an email protocol; printed b agrees
+
+## C09_35
+G07985 | NOTE | stem began with stray text "SSC DP Constable Exam 2020(16/12/2020 (Shift-03))"; removed from the question
+
+## C09_36
+G08021 | NOTE | stem and option (c) had OCR text spillover; cleaned. Answer (b) unchanged
+G08063 | NOTE | zip (a) can also help, but exam key and best answer for exceeding limit is cloud link (d)
+
+## C09_37
+G08090 | NOTE | arguable: the part after @ is the domain, which can be a company domain, website or provider name; accepted key (c)
+
+## C09_41
+G08293 | NOTE | option (c) 'To' cannot be empty is arguable (mail can go with only Bcc); key (b) kept
+G08357 | NOTE | arguable structure question; (a) per source key
+
+## C09_42
+G08837 | printed d | correct c | multiple @ signs make an email ID invalid; multiple digits/letters/dots are fine
+G10550 | printed b | correct c | Gmail/Outlook show a prompt asking to send without subject
+G10661 | printed a | correct c | Gmail categorises mail with labels, not spaces
+G10662 | DROP | option (d) truncated
+G10663 | DROP | option (a)/(d) truncated, question text broken
+G10664 | DROP | option (d) truncated
+G10724 | DROP | option (d) truncated; correct option unclear
+G10691 | NOTE | key (d) Ayyadurai kept (Tomlinson not offered); conflicts with G10688 (Tomlinson 1971)
+G08429 | NOTE | 'Date within' field per key
+
+## C09_43
+G02932 | printed b | correct d | chatting is a real-time conversation (source's own explanation says so); (b) describes a forum/chat room area
+G02738 | NOTE | Twitter is now called X; answer unchanged
+G02740 | NOTE | ordering by monthly active users; WhatsApp and Instagram are close, key order Facebook, YouTube, WhatsApp, Instagram
+
+## C09_44
+G02965 | printed d | correct c | all four are social networking sites; dark web option is wrong
+G03025 | NOTE | arguable count; accepted key (c) 3
+
+## C09_45
+G08855 | DROP | all four options (finding people, file transfer, community games, journals) are valid Internet services; no single correct option
+G08431 | NOTE | Skype video call needs webcam, microphone, speaker; key (a) kept
+G08432 | NOTE | emoticon button position varies by app; key (d) bottom kept
+
+## C09_46
+G10795 | DROP | options garbled/merged with another question text; option (c) missing
+G08870 | NOTE | Blinkit owned by Zomato (parent renamed Eternal in 2025); key (b) kept
+
+## C09_47
+G10880 | DROP | all three named models (B2C, C2B, C2C) are common types, so no option is correct; printed b is wrong and (d) is also not valid
+G10882 | NOTE | Alibaba is mainly B2B; key accepts d (more than one) because AliExpress is B2C
+
+## C09_48
+G02975 | printed b | correct c | the program that serves HTML pages on request is a web server; a web page is only the document
+G03033 | printed d | correct c | a blog needs only domain name, hosting and CMS; security-agency approval and MS-Word are not required, DHTML/CSS optional
+
+## C09_49
+G03265 | NOTE | <meta> also defines metadata, but the key accepts <head> (container of document information)
+G03285 | NOTE | Inward CSS is not a valid type; answer as printed
+
+## C09_50
+G03305 | printed c | correct a | the attribute value is "left"; align is the attribute name
+G03298 | NOTE | strictly <!DOCTYPE html> precedes <html> in HTML5, but exam key accepts <html>
+G03313 | NOTE | align is deprecated in HTML5 but the values left, center, right are valid; key a
+
+## C09_51
+G03319 | DROP | options (b) frameset width and (d) frameset columns are both invalid HTML attributes (two correct options)
+G03320 | NOTE | innerHTML also writes into HTML, but the standard key is document.write()
+
+## C09_52
+G09910 | DROP | statement-count question with the statement truncated; options 0-3 only
+G10922 | DROP | statement-count question with garbled stem; options 0-3 only
+G10957 | NOTE | arguable (web portal / web directory); kept printed key web directory
+G10730 | NOTE | option (c) had OCR junk text; cleaned to WWW (World Wide Web)
+G10568 | NOTE | OCR junk removed from stem
+
+## C09_53
+G11929 | DROP | option (c) text garbled by OCR and option (b) has stray characters
+G12088 | NOTE | options garbled in source (d) merged with (e); rebuilt standard four options plus (E) None of the above, answer d
+G03057 | NOTE | padlock colour green is the exam key (modern browsers show grey/black)
+G03203 | NOTE | .pdf is the key (not an archive format); .zz treated as compressed
+
+## C09_54
+G03217 | NOTE | .MP3 is the key (audio); .MOV4 is not a real format but the key accepts a
+
+## C09_55
+G03230 | NOTE | Digital media called "third medium" per the exam key (print, electronic, digital).
+G03248 | NOTE | PNG is also lossless; TIFF fits "very high quality but larger file sizes" per the key.
+G03251 | NOTE | Statement (i) accepted as true per the key; (ii) false because forward mapping can map many input pixels to one output pixel.
+
+## C09_56
+G03612 | DROP | Chat abbreviation/emoticon image is missing from the stem; cannot be answered in words.
+G05354 | DROP | Question stem is truncated ("the computer is not?"), meaning unclear.
+G03786 | NOTE | Per key, Word document (plain text file) is not a multimedia element; arguable since text is a multimedia component.
+G05273 | NOTE | Exam name was embedded in the stem and header tags empty; tag set to Model.
+
+## C09_57
+G11979 | NOTE | Photoshop is mainly an image editor; Adobe Flash is the accepted multimedia authoring tool (printed c kept)
+
+## C10_01
+G03323 | NOTE | options (b) and (c) are identical in the source; (d) both true is correct
+G03330 | DROP | two incorrect statements: (a) Windows NT by Oracle, and (c) Windows 1.0 as extension of Windows 10
+G03372 | NOTE | 49 Indian-language fonts is the exam key (SSC CGL 2010); not independently verifiable
+
+## C10_02
+G03387 | DROP | all four options (XP, 10, 7, 11) are valid Windows versions; printed d is wrong, no correct option
+G03396 | NOTE | weak question; X-Windows chosen per exam key (X Window System is base tech for GUI building)
+G11029 | DROP | stem garbled ('GUI ceewpeto veneR neslee nw-'), options ambiguous
+G03494 | NOTE | stem had a blank lost in OCR; answer six (Windows 7 editions)
+
+## C10_03
+G03382 | NOTE | list text was garbled in source; reconstructed as desktop/taskbar/start vs close-sign out/refresh/properties; answer (b) unchanged
+G03390 | NOTE | key says one tab; accepted as the exam key
+G03454 | NOTE | arguable; key says 4 standard icons, accepted
+G03460 | NOTE | key accepts Aero Snap only; accepted
+G03462 | NOTE | key says Menu bar; accepted
+G03334 | NOTE | key says Continent; accepted
+
+## C10_04
+G03472 | NOTE | recommended scale depends on display (often 125%/150%), so statement (b) is the incorrect one; key accepted
+G03475 | NOTE | number of right-click options on This PC varies by system; key 10 accepted
+G03476 | NOTE | stem says "top" but minimized apps appear on the taskbar (bottom); answer taskbar
+
+## C10_05
+G03528 | DROP | figure question (identify the window) cannot be answered in words
+G03529 | NOTE | Win7 Taskbar tab has 4 check boxes (lock, auto-hide, small icons, Aero Peek); source explanation counts 3 but printed key is 4
+
+## C10_06
+G11065 | DROP | option (d) truncated ("The lock and unlock the taskbar section can"); option text unusable
+G11073 | DROP | stem says "End menu" (no such menu; misprint for Start menu), question text unreliable
+
+## C10_08
+G09619 | DROP | stem garbled (legacy-font Kannada text), options unusable
+G03349 | printed d | correct a | DEL deletes files only; directories are removed with RD/RMDIR
+G03331 | NOTE | (c) is also arguable (file and folder cannot share an identical name in one folder), but (d) is unambiguously false; key d kept
+G03339 | NOTE | source had list labels (VI) typo for (IV); list II relabelled p-s and list I 1-4 to avoid capital letters in brackets
+G03340 | NOTE | list II relabelled p, q, r to avoid clash with option letters
+
+## C10_09
+G03417 | NOTE | Strictly any same-name file clashes in one folder; key option (c) kept as printed.
+
+## C10_10
+G06041 | NOTE | NTFS also supports symbolic links; exam key hard links and junctions kept.
+
+## C10_11
+G06155 | NOTE | Q text says absolute path; answer C:\config.ini
+
+## C10_12
+G06224 | NOTE | Explorer's New > Folder auto-names the folder; the exam key (error on same name, e.g. when renaming) is accepted
+
+## C10_13
+G08776 | NOTE | option (a) ".way" is likely a typo of .wav; .bin is the executable/binary option
+G09545 | NOTE | options (a), (b), (c) are all file operations so "more than one of the above" accepted
+
+## C10_14
+G12036 | DROP | option (d) truncated in source ("Files stored to NTFS partitions can be as")
+G11002 | NOTE | option (d) was truncated; reconstructed from header text (new folder = Ctrl + Shift + N); answer (b) unchanged
+G11023 | NOTE | option (a) had OCR noise; cleaned to "JPG, CPX, GCM"; answer (d) unchanged
+G11916 | NOTE | stray OCR text "nw?" removed from stem
+G11955 | NOTE | option (d) had garbled bilingual noise; cleaned to "Both (a) and (b)"
+G12147 | NOTE | stem garbled (".sound"); rewritten as "Windows sound file extension is ____"
+G03388 | NOTE | Ctrl + D (delete to Recycle Bin) as per key; also SEE G06167
+
+## C10_15
+G03598 | NOTE | Ctrl+Alt+Delete accepted per key; Ctrl+Shift+Esc (direct) not among options
+G03609 | NOTE | Ctrl+Alt+Delete opens security screen with Task Manager option; key answer Task Manager accepted
+
+## C10_16
+G06211 | NOTE | Alt+Ins as copy is an obscure/legacy file-manager shortcut; key answer (c) accepted
+G06195 | NOTE | Ctrl+F is Forward in Outlook, but general meaning Find accepted
+
+## C10_17
+G11114 | NOTE | Ctrl + Alt + Del opens the security screen from which Restart is chosen; accepted as the exam key.
+
+## C10_18
+G03544 | DROP | Offline configuration, Online configuration, Windows PE and Down-level are all documented Windows Setup phases; no option is clearly not a process.
+
+## C10_19
+G03873 | NOTE | Alt + Tab also switches windows; key accepts Alt + Shift + Tab (reverse order) as printed (d)
+
+## C10_20
+G06200 | NOTE | Device Manager is the tool for hardware devices (reached via Control Panel); other options do not manage hardware
+
+## C10_21
+G12138 | NOTE | options (d) and (e) were merged by OCR; split into (D) ...explanation of (A) and (E) None of the above
+G11117 | NOTE | option (a) had OCR junk text; cleaned to "Backup or Restore Wizard"
+
+## C11_01
+G03681 | NOTE | plain-text source loses formatting; (d) chosen as the only option with exponents (c H2O is subscript)
+G03627 | NOTE | Notepad is a text editor; key accepts Wordpress (CMS) as the one that is not a word processor
+
+## C11_02
+G03806 | printed c | correct b | Word is started with the Start button (Start > All Programs > Word); Program is a menu item, not a button
+G03834 | NOTE | in newer Word these are Ribbon tabs; exam key accepts Menu Bar
+
+## C11_03
+G03978 | NOTE | option (c) text garbled in source ('five', 'or do both'); (c) is the accepted answer as Save As allows new name, location and format
+G04056 | NOTE | default extension is .docx in Word 2007 onwards; .DOC is the only Word extension among options
+
+## C11_05
+G08917 | DROP | option (d) truncated
+G08920 | DROP | option (d) truncated
+G11187 | DROP | option (d) truncated
+G12192 | DROP | options are bare names, matching pairs missing
+G12289 | DROP | question stem garbled/lost
+G03710 | DROP | image-button question, cannot be answered in words
+G03808 | NOTE | key says Tools (old Word menu); in Word 2007+ it is Review tab
+
+## C11_06
+G06370 | NOTE | battery-saver behaviour; only (b) is plausible
+G06587 | NOTE | Style Set not addable per exam key
+G06550 | NOTE | stem refers to missing "provided text"; answerable on its own
+
+## C11_07
+G11135 | NOTE | stem has stray garbled text ("veneR nw?") after the question; question is answerable, kept (Word Art is not a Task Pane pane)
+G11195 | DROP | stem is garbled legacy-font text, question unreadable
+G06678 | NOTE | Ribbon also arguable; Quick Access Toolbar (frequently used commands) accepted as per key
+
+## C11_08
+G03815 | NOTE | save methods counted as 3 (Ctrl+S, File>Save, Quick Access Toolbar) per key
+
+## C11_09
+G05711 | NOTE | option (c) is also a true statement but (b) is the concept ignored in the scenario
+G06411 | NOTE | option text "file" kept in lower case as printed
+
+## C11_10
+G06544 | NOTE | valid only for classic Office (Word 2003 and earlier); newer versions use File - Options - Customize Ribbon
+G06655 | NOTE | arguable; Word is launched from the Start menu
+
+## C11_11
+G06743 | NOTE | Page layout settings can be changed on the Print screen; keyed (a) accepted
+G06817 | NOTE | Loosely worded; MS-Word is the accepted key
+
+## C11_12
+G11236 | DROP | "How many ways can you save a document?" has no settled factual answer
+G07027 | NOTE | Word offers Continue Numbering explicitly (option d accepted)
+G11238 | NOTE | Retrieve is the key's accepted answer; wording is dated
+
+## C11_13
+G04083 | printed a | correct b | Blinker is not a standard term; the mark showing the position in text is the Cursor (insertion point)
+
+## C11_14
+G06619 | NOTE | Odd wording; accepted key (d) refers to the Search box (Tell me) locating words/commands/Help content
+
+## C11_15
+G06676 | NOTE | question accepts Paste Special as the key answer
+
+## C11_16
+G11108 | DROP | picture/dialog-box figure question, cannot be answered in words
+G11237 | DROP | garbled question text ('command document'), no clear single answer
+G11197 | NOTE | Replace is in the Edit menu of menu-based Word (2003 and earlier); key accepts (b)
+G11088 | NOTE | Word 2007 undo limit is 100 actions as per key
+
+## C11_17
+G03705 | DROP | options do not contain the right term (regular/bold/italic describe Font Style; options list Font Size, Color, Effects, Size)
+G03921 | DROP | repeated-word wavy line colour depends on version (green in Word 2007/2010, blue in 365), red is spelling only; key unreliable
+G03771 | NOTE | Effects are in the Font dialog's Font tab; option (a) accepted as per key
+
+## C11_18
+G04034 | DROP | screenshot-based question, figure not available
+G04022 | NOTE | subscript is a font effect while the rest are font styles; key (a) accepted
+G04052 | NOTE | CASE (computer-aided software engineering) workbench accepted per IBPS key; not core word-processing
+
+## C11_19
+G06406 | DROP | question depends on a figure (formatting of the shown word 'Prestige' not visible in text)
+G06421 | NOTE | keyed (c) Equalize Character Height; only option not among standard Word Font dialog items
+
+## C11_20
+G06510 | NOTE | options (a) Ctrl + Shift ++ and (b) Ctrl + Shift += are the same keystroke in practice; keyed (b) kept
+G06594 | NOTE | Equalize Character Height keyed as the unavailable effect
+
+## C11_22
+G03857 | DROP | question text broken: the bullets icon/symbol is missing from the stem ("represents :")
+
+## C11_23
+G03878 | NOTE | statement (ii) ambiguous; kept exam key (d)
+G03888 | DROP | sample document not available
+G03955 | DROP | sample document not available
+G03956 | DROP | sample document not available
+G04000 | printed c | correct b | triple-click selects a paragraph; double-click selects only a word
+
+## C11_24
+G04137 | NOTE | Format menu is Word 2003 style; kept exam key (d)
+G04151 | NOTE | statement (ii) ambiguous; kept exam key (d)
+
+## C11_27
+G11247 | DROP | option (d) truncated ("Ctrl + E is used to"), cannot copy option text; also Word has four alignments so (a) is the intended answer
+
+## C11_28
+G03768 | NOTE | statement (ii) is arguable (Word can show several documents side by side); answered per exam key (b)
+
+## C11_30
+G04101 | NOTE | option (c) insert/section break is loosely also a break; exam key Ctrl + Enter (b) chosen
+G06534 | NOTE | Design tab holds Watermark in Word 2013+; Word 2007/2010 had it under Page Layout
+
+## C11_31
+G06789 | NOTE | Both document title and page number can appear in a header/footer; key answer page number (c) kept
+
+## C11_32
+G08906 | DROP | option (d) truncated and options (b),(c) contain garbled text
+G11168 | DROP | option (d) truncated mid-sentence, so ANS text cannot be copied exactly
+
+## C11_33
+G11172 | DROP | option (d) text truncated in source ("binding side of")
+G03658 | NOTE | icon image missing; answered Split Table per key
+G03696 | NOTE | SRC says max 36 columns; actual Word limit is 63 columns
+
+## C11_34
+G03918 | DROP | figure/icon question that cannot be answered in words
+G03901 | NOTE | first and last cell merge only possible with all cells between; (a) is the false statement
+G04086 | NOTE | options (a) and (d) are identical in source; answer (b) unaffected
+
+## C11_35
+G04097 | DROP | options garbled/ambiguous (icon-labelled a-d directions with no figure); not answerable in words
+G06431 | NOTE | SEE G03758 retained
+
+## C11_36
+G06818 | NOTE | 'Plain Grid' is the only option resembling a Word table style (Table Grid/Plain Table); other options are citation styles
+
+## C11_37
+G11189 | NOTE | option (d) text in source ends with a stray "./" kept as printed
+G03730 | NOTE | option (b) is also dubious, but key answer (a) (F1 not F5 opens Help) is the clear error
+
+## C11_38
+G03900 | printed d | correct c | Table of Contents is under the References tab, not Insert
+G03813 | NOTE | Word 2007/2010 also has Insert > Clip Art; key answer Insert Picture accepted
+
+## C11_39
+G04153 | DROP | radical-symbol options are garbled text (ex / n X) that cannot be judged in words
+G04144 | NOTE | Rotate Tool wording arguable (Word uses Rotate handle/Rotate command); only option that fits
+G04043 | NOTE | Cross Reference is in Insert (Links) and References (Captions) groups, not in TOC group
+
+## C11_40
+G04166 | NOTE | WordArt is also a graphic feature; clipart is the keyed answer
+G06482 | NOTE | Tell me / Search box is the keyed answer; F1 also opens Help
+
+## C11_41
+G06521 | NOTE | Word 2013+ actually uses 1.08; exam key 1.15
+G06558 | NOTE | Review > Restrict Editing also exists, but Protect Document menu is under File; key (c)
+G06571 | NOTE | Merge here read as Combine documents; key (a)
+
+## C11_42
+G06692 | NOTE | Options (a) and (b) both loosely fit; key (b) as printed
+
+## C11_43
+G07059 | NOTE | arguable wording; keyed answer Exclusion Dictionary accepted
+
+## C11_44
+G03576 | NOTE | Word 2007 undo limit 100 as per key
+
+## C11_45
+G03720 | DROP | two correct options: Ctrl + L (left) and Ctrl + R (right) are both correct
+
+## C11_46
+G03855 | NOTE | F5 opens Find and Replace (Go To tab); keyed answer F5 accepted
+
+## C11_47
+G03890 | DROP | question text garbled: items of the matching list (1. Italic, 2./3. Font Size shortcuts) are mixed into the tags and stem, so the question cannot be reconstructed reliably
+
+## C11_48
+G04013 | NOTE | key accepts both Equations and Symbols (Insert tab holds both); Symbols alone is arguable, printed key (a) followed
+
+## C11_49
+G04180 | printed a | correct d | Close only closes the document; Exit (Alt+F4) closes the Word application
+G04844 | NOTE | key Ctrl+F kept as printed (exam key); Ctrl+H opens Find and Replace Replace tab directly in Word 2010+, so question is arguable
+
+## C11_51
+G06508 | NOTE | stem had a stray exam-tag prefix removed; option (D) text is garbled in source but (B) is clearly the only correct pair
+G06536 | NOTE | option (D) Ctrl + Alt + F is also the footnote shortcut; kept printed answer (A) as the menu route asked by the key
+G06573 | DROP | refers to a paragraph that is not given; unanswerable as printed
+
+## C11_52
+G06626 | NOTE | arguable key; Page Up/Down is the only option matching the source explanation
+G06597 | NOTE | Ctrl + W / Ctrl + F4 close only the document, but only Alt + F4 is among the options
+
+## C11_57
+G07044 | NOTE | "perform a task as before" read as Undo (Ctrl+Z) per printed key; Ctrl+Y (Redo/repeat) is the rival
+
+## C11_58
+G08913 | NOTE | options (b) and (d) are identical in source; answer (a) Ctrl + H unaffected
+G08919 | NOTE | stem had OCR garbage tail, removed
+G11099 | NOTE | stem had OCR garbage tail, removed
+
+## C11_59
+G11249 | DROP | stem garbled (legacy-font text), question not readable
+G11270 | DROP | statements 1-4 missing, only "Ctrl + L - Inserte link" fragment
+
+## C11_60
+G11379 | printed a | correct d | Ctrl + A selects the whole document; Ctrl + W closes it
+G12285 | NOTE | Shift+F3 is Word's change-case key (cycles lower/UPPER/Title); OCR noise in options cleaned
+G12288 | NOTE | stem and option (a) had OCR noise, cleaned
+
+## C12_01
+G04185 | printed d | correct a | VisiCalc (option typed VisiCale) is the spreadsheet package; Snowball is a debt-repayment method
+G04245 | NOTE | Max column width 255 is the accepted key; default col width 8.43, default row height 15, max row height 409
+G04317 | NOTE | Statement ii as typed (Sheet1 vs Sheet 2) is loose; key d accepted, only option with i true and iii false
+G04318 | NOTE | Options (a) and (b) look identical in source (Book-1); answer c Book1 unaffected
+G04185 | NOTE | Option (a) text OCR 'VisiCale' corrected to VisiCalc
+
+## C12_02
+G04355 | NOTE | Only .xls fits among options (.xlsx not offered); key d accepted
+G04359 | NOTE | Workbook holds worksheets and chart sheets; key d accepted over (a)
+
+## C12_03
+G04415 | NOTE | Option 'Free Pane' taken as garbled 'Freeze Pane' (the only plausible choice)
+G04532 | NOTE | Paint saves JPG; the wrong pair is PowerPoint .PTP (should be .PPT)
+G04557 | NOTE | Question wording 'does NOT allow' is garbled; intended meaning is the action that blocks structural changes (Protect Workbook)
+
+## C12_04
+G04585 | NOTE | Title bar is above the worksheet but is not an option; Formula bar is the intended key
+G04636 | NOTE | Option text 'Sheet 3!A10' has a stray space; the correct syntax is Sheet3!A10, intended answer d
+G04671 | NOTE | Excel zoom range is 10% to 400%; source's 500% is wrong but does not affect the answer
+
+## C12_05
+G07141 | NOTE | key answer (b) kept: weekday-name text is not recognised by TIMEVALUE per source; other options are standard formats
+G07244 | NOTE | option (a) text is truncated in source; kept as is
+
+## C12_06
+G07348 | NOTE | stray text 'Delhi Police Constable 2025(06 Jan, 2026 Shift 3)' removed from start of question stem
+G07350 | NOTE | stray text 'Delhi Police Constable 2025(06 Jan, 2026 Shift 3)' removed from start of question stem
+G07299 | NOTE | option (D) has stray trailing word 'Excel' in source; kept as is
+G07474 | NOTE | 255 is maximum column width in characters; accepted per key
+
+## C12_09
+G04248 | DROP | image/screenshot question, cannot be answered in words
+G04249 | NOTE | AutoSum accepted as key answer (combines adjacent cell contents)
+
+## C12_10
+G04506 | NOTE | both statements are true, so Neither (d) is the key for 'FALSE' question
+
+## C12_11
+G04628 | DROP | refers to a worksheet figure (cell with value 213) that is not given; cannot be answered in words
+G04638 | NOTE | options OCR-garbled (l for 1); restored as AA, 1AA, A1A, AA1; correct is AA1 (d)
+
+## C12_13
+G07626 | NOTE | $A1:$A5 also denotes the same cells, but the basic range notation A1:A5 is the exam key (d)
+
+## C12_14
+G08941 | DROP | needs a figure (cell containing 30 not shown); cannot be answered from text
+G11438 | NOTE | option (d) was truncated in source; completed as "absolute reference, column and row both locked" (answer d unchanged)
+G11502 | NOTE | OCR "Al" in options corrected to "A1"
+G11559 | NOTE | OCR "a filed" corrected to field
+
+## C12_17
+G04648 | DROP | image-based question (icons not available); options (c) and (d) are identical
+G04560 | NOTE | screenshot question kept; answerable from text (value spanning two columns = Merge Cells)
+G04654 | NOTE | options (a) to (d) were garbled in source; reconstructed as statements 1 and 2 with options Only (b) / Neither / Both / Only (a)
+
+## C12_23
+G11481 | NOTE | stem had OCR garbage after the question mark; cleaned. Printed b = Active, correct.
+G11496 | NOTE | arguable: worksheet and spreadsheet are used as synonyms; printed key (a) Worksheet kept as the exam key.
+G11514 | printed b | correct a | a letter+number combination (cell address) represents a Cell, not a Row
+
+## C12_24
+G11570 | NOTE | stem tail is OCR-garbled Hindi; English stem clear, answer Right
+G04294 | NOTE | real Excel error is #N/A (no '!'); answer #Errors! still the invalid one
+G04335 | NOTE | printed d kept; en-dash likely OCR of hyphen; semicolon valid only in some locales
+
+## C12_25
+G04641 | NOTE | % is modulus in programming languages (Excel uses MOD); exam key a kept
+
+## C12_27
+G08923 | DROP | option (b) is blank/garbled in the source
+G08953 | NOTE | SUM(1,"A") with literal text gives #VALUE!, which propagates through /0
+
+## C12_28
+G04215 | DROP | spreadsheet figure not available (question depends on an image)
+G04223 | NOTE | formula in A10 refers to itself (circular); treated as testing value 75, answer D
+G04247 | NOTE | figures missing; answer PivotChart (key c) accepted
+
+## C12_29
+G04277 | NOTE | source formula lacks a comma before "CD"; evaluated as intended, answer BC
+
+## C12_30
+G04337 | DROP | table/sheet figure missing; text-vs-number cell contents cannot be determined
+G04345 | DROP | needs sample worksheet (value of B1) which is missing
+
+## C12_31
+G04516 | DROP | needs sample worksheet (value of B5) which is missing
+G04571 | NOTE | literal A unquoted would strictly give #NAME? in Excel; exam key 4 accepted
+
+## C12_32
+G04587 | DROP | depends on a figure (cell values C2, C3 not given in text)
+G04611 | DROP | depends on a sample worksheet that is not available
+G04613 | DROP | depends on a sample worksheet that is not available
+
+## C12_33
+G04663 | DROP | depends on a worksheet figure (cell contents A1, B1, A2 not given in text)
+G04655 | NOTE | DAYS() exists in Excel 2013 and later, but key answer WEEK() is the clearly invalid function
+G07099 | NOTE | arguable wording (FLOOR also rounds to a multiple); exam key CEILING accepted
+
+## C12_34
+G07225 | NOTE | MAXIF is not a real Excel function (real: MAXIFS, Excel 2019+); question assumes it exists, key (b) kept
+
+## C12_36
+G07367 | NOTE | TOROW is the key; TRANSPOSE flips a range but TOROW is the function that converts to a single row.
+G07395 | NOTE | IFS is the key (first TRUE condition); SWITCH matches exact values, not conditions.
+
+## C12_37
+G07412 | NOTE | TABLE is the key (Data Table uses {=TABLE()} array); options are loosely worded.
+G07441 | NOTE | Question prints single quotes around Yes/No; answered as intended with double quotes.
+
+## C12_38
+G07505 | NOTE | Both =A1+10 and DATE(YEAR,MONTH,DAY+n) add days; EDATE adds months and WORKDAY adds working days, so DATE accepted as printed.
+
+## C12_40
+G07747 | NOTE | key answer (a); newer-version file opens with limited functionality
+G08936 | NOTE | sample worksheet not given; E2 holds the SUM of B2:D2, taken as 30 per key
+G08938 | DROP | CEILING(E5,100) depends on the sample worksheet which is missing
+G08954 | NOTE | stem truncated in source; reconstructed as AVERAGE(4-4, 8/4/2, 3+4/2) = 2
+G11436 | NOTE | options (c) and (d) were garbled/truncated; reconstructed (ROW(A1) works, COLUMN(A1) gives 1 repeatedly)
+G11445 | DROP | match-the-columns garbled/truncated; list II incomplete
+G11465 | printed d | correct a | IF returns exactly one output for a given input
+
+## C12_41
+G11511 | DROP | stem garbled (legacy font), unreadable question
+G12292 | NOTE | options garbled in source; reconstructed, fifth option 'None of the above' kept as (E); answer a
+G04399 | DROP | refers to a chart image not given
+G04406 | DROP | refers to a chart image not given
+
+## C12_42
+G04445 | NOTE | ambiguous; Line chosen as printed key (change over years)
+G04652 | NOTE | exam key is 7; actual Excel versions list more chart types
+
+## C12_43
+G04471 | NOTE | exam key is 7; Spelling dialog buttons vary by version
+G04365 | NOTE | key accepted; deleting a sheet is blocked when sheet/workbook structure is protected
+
+## C12_44
+G04649 | printed b | correct d | Macros are inserted/recorded from the Developer tab (Code group); View tab only has a Macros run/view button
+G04529 | NOTE | options (b) and (c) both lead to Insert Page Break; (c) chosen as printed, since it names selecting the row first
+G04664 | NOTE | stem says "sort tab" (garbled); source explanation shows it means the Insert tab; Paragraph group is not there
+
+## C12_46
+G07730 | NOTE | arguable; key accepts macro (a); QAT still needs settings, slicers only filter
+G12290 | NOTE | SUBTOTAL(9) ignores filtered-out rows; manually hidden rows are included (only 109 ignores them); key (c) accepted
+G12196 | NOTE | source option (d) was truncated; completed with standard wording
+G03924 | NOTE | source options garbled; list-II and combination options reconstructed from SRC
+
+## C12_47
+G04207 | DROP | screenshot question; image labels A-D not available
+G04368 | NOTE | Name Box shows active cell D5 after release; options (b),(d) are drag-size displays
+
+## C12_48
+G04472 | NOTE | option (d) printed as 'Ctrl + l' (OCR of Ctrl + I); kept as printed, answer is Ctrl + I
+G04470 | NOTE | 'Crtl' typo in options corrected to 'Ctrl'
+G04477 | NOTE | stray exam tag text removed from stem
+G04487 | NOTE | 'series of constant cell' means contiguous range; Shift
+
+## C12_49
+G04595 | NOTE | Ctrl + colon (Ctrl+Shift+;) inserts time; accepted key (a)
+
+## C12_52
+G07285 | NOTE | keyed answer is fill-handle drag with Ctrl; other options clearly wrong
+
+## C12_54
+G07573 | NOTE | option (a) "Home -> Insert" accepted (Home > Cells > Insert Sheet Rows)
+G07610 | NOTE | key is Shift + Spacebar (select row); question wording about row above is loose
+
+## C12_55
+G11313 | DROP | garbled/truncated match-the-list question (list items missing, OCR junk)
+
+## C12_56
+G11440 | NOTE | Protect Workbook is under Review tab (also File > Info); exam key Review
+G11571 | NOTE | Ctrl+Shift+Spacebar (or Ctrl+A) selects whole sheet; key (b)
+
+## C13_01
+G04791 | NOTE | .pot (d) is also a PowerPoint template extension; exam key (a) .ppt accepted
+G04901 | NOTE | .pot/.potx and .pps/.ppsx are also PowerPoint extensions; key (b) .ppt/.pptx accepted as the standard pair
+
+## C13_02
+G09768 | NOTE | stem had OCR garbage ("peelee nw?"), removed; answer unaffected
+G11109 | DROP | stem is garbled font-encoded text (unreadable question)
+G11718 | NOTE | .pot (c) is the 97-2003 template extension; key (a) .potx accepted as the standard
+G04790 | DROP | in PowerPoint 2013 Review tab all four (Spelling, Thesaurus, Translate, Research) exist, so no clear correct option
+
+## C13_03
+G04945 | NOTE | PowerPoint has no macro recorder (only VBA), but the exam key accepts (i) and (ii); kept (A)
+G08964 | NOTE | In 2010 "Online Pictures" does not exist either (2013 feature), but key is (A) Screenshot under Media; kept (A)
+G11110 | NOTE | Stem had trailing OCR garbage ("efnmmee veneR nw?"); removed it. Answer (C) Shape (Illustrations group)
+
+## C13_04
+G11664 | DROP | stem is garbled legacy-font text, question cannot be recovered
+G04693 | DROP | depends on a figure showing slide layouts (options are image labels i-iv)
+G11666 | NOTE | stem partly garbled; reconstructed from "(paragraphs, drawing and editing)" as the Home tab groups question; answer Home
+G04782 | NOTE | PowerPoint 365 default is 16:9 widescreen but 4:3 is also a standard size; kept exam key (A) 4 : 3
+
+## C13_05
+G04884 | printed d | correct c | Slide Master (Master) changes fonts of all slides; Style is not the mechanism
+G04949 | NOTE | old PowerPoint 2003 toolbar question; key answer Common Tasks toolbar accepted
+
+## C13_06
+G11628 | printed c | correct b | a file of readymade styles is a Template; Wizard is a guided dialog, not a file
+G08962 | NOTE | default is 16:9 in PowerPoint 2013 and later (4:3 in 2010 and earlier)
+G11644 | NOTE | option (c) and (d) text had OCR garbage/truncation; cleaned (Notes Master; View tab); answer unchanged
+G04677 | NOTE | option (b) printed ".giv" is a typo for .gif; All of these accepted
+G04679 | NOTE | Rotate (incl. Flip) is the only sensible option; key accepted
+
+## C13_07
+G04762 | DROP | options (a) and (c) are identical (both "Only (i)"), two correct options
+G04749 | NOTE | Scale is under Size in Format Object pane; accepted as printed
+
+## C13_08
+G04965 | NOTE | Emboss is not in PowerPoint font options; (b) accepted per key
+
+## C13_09
+G11656 | DROP | options garbled/ambiguous; PowerPoint 2010 ClipArt path is Insert > Images > Clip Art, no clean option
+G04828 | printed c | correct b | statement (ii) misdescribes Normal view (thumbnails on left, large slide window beside), so it is false
+G04829 | NOTE | Presenter View is not listed among View tab presentation views; key (a) accepted
+G11641 | NOTE | option (d) text truncated in source; completed as Insert tab > Images group > Pictures > This Device
+G08969 | NOTE | options (d) trimmed of stray OCR text
+
+## C13_10
+G04706 | NOTE | Wipe exists both as a transition and as an animation; exam key (Animations) accepted
+G11711 | NOTE | option (d) truncated in source; completed as all slides of the presentation appear as thumbnails
+G08960 | NOTE | Presentation View is also not a standard view but Excel View is the clear answer
+
+## C13_11
+G07810 | NOTE | Both Animations (objects) and Transitions (slides) apply visual effects; key accepts Animations.
+G08967 | NOTE | Stem had garbled Hindi text after the English; removed, English question answerable.
+G11630 | NOTE | Key is Animation Objects (older PPT term); accepted as printed.
+
+## C13_12
+G04780 | DROP | Both statements are false (correct: False, False) but no option says so; (a) and (b) are identical duplicates.
+G04869 | NOTE | Obscure old-PowerPoint term; accepted key (title and number of upcoming slide).
+
+## C13_13
+G03620 | NOTE | Macromedia/CorelDraw treated as graphics software by the key; FoxPro is the clear non-graphics answer.
+G04382 | NOTE | Table accepted by the key for text-and-number multi-item display (SmartArt/Bullet arguable).
+G11632 | NOTE | No source explanation; Rehearse Timings is the only real option for setting slide timings.
+
+## C13_14
+G04771 | NOTE | Ctrl+M inserts a new slide (key says blank slide); accepted as printed.
+
+## C14_01
+G05046 | printed d | correct b | UPSC 2020 official key is 1, 3 and 4 only; wireless power transmission is not an AI task and story/song creation was not judged effective
+
+## C14_02
+G05119 | NOTE | usual keyed answer IF-THEN rules (fuzzy rule base has no ELSE)
+
+## C14_03
+G11741 | DROP | option (d) text truncated
+G11765 | DROP | stem incomplete and numeric options meaningless
+G12225 | DROP | options garbled and merged with extra text
+G12227 | DROP | option (d) truncated
+G12305 | DROP | options (b) and (d) truncated
+G12309 | DROP | statements missing, options garbled
+
+## C14_04
+G04990 | NOTE | arguable; key accepts Cloud
+
+## C14_05
+G11768 | NOTE | HTTP is also usable in IoT but MQTT is the keyed IoT-specific protocol; stem has OCR garbage removed
+G11771 | NOTE | arguable; keyed answer protocol abstraction kept
+G11774 | NOTE | option (c) text had OCR garbage; reconstructed as a correct statement
+G11777 | NOTE | stem OCR garbage removed
+G12311 | DROP | broken text: option (d) missing, merged with other questions; correct answer would be Desktop computer
+
+## C14_06
+G05051 | printed a | correct d | Platform as a Service gives a higher abstraction level making the cloud easily programmable
+G05112 | NOTE | arguable; keyed answer Pervasiveness accepted
+G11793 | DROP | truncated stem: statements 1 and 2 missing
+
+## C14_07
+G04979 | NOTE | stem began with garbled OCR text ("Data Visualization 9. Utilization of Analysis Results. 8."); removed, question itself is clear
+G05036 | NOTE | statement 2 arguably true (NFTs are traded on blockchain); key and source treat it as false, answer (A) kept
+
+## C14_08
+G11792 | DROP | stem truncated: statements 1 and 2 missing, only statement 3 given (repeat of G05041)
+G11402 | NOTE | stray OCR noise ("GoenjCe veneR nw?") removed from stem; no SRC, answer (C) is factually correct
+G09003 | NOTE | no SRC; answer HDFS verified from knowledge
+
+## C14_09
+G09654 | printed b | correct c | a virus attaches to a host program; Trojan horse is a separate malware, not the attached-to program
+
+## C14_10
+G09759 | NOTE | arguable between virus attack and Trojan horse; kept printed Trojan horse
+G10485 | printed d | correct b | worms are a separate malware class; Polymorphic, FAT and Retro are all virus types
+G12222 | DROP | option (d) text truncated ("...until a predefined condition is")
+
+## C14_11
+G08808 | DROP | option (d) truncated in source
+G08811 | DROP | option (d) truncated in source
+G08813 | DROP | option (d) truncated in source
+
+## C14_12
+G08971 | DROP | option (d) truncated and question text garbled with OCR junk
+G10470 | DROP | option (d) truncated/garbled in source
+G10504 | DROP | option (d) truncated in source
+G10474 | printed b | correct d | replacing a site's address with another site's is DNS hijack/pharming, not phishing
+G08814 | NOTE | spam taken as the least serious risk per key
+G10973 | NOTE | spam taken as the least serious risk per key
+G10865 | NOTE | DoS attacks accepted as the computer-threat class per key
+
+## C14_13
+G12023 | DROP | Both Authorisation (b) and Authenticity (d) are outside the CIA triad: two correct options
+G12301 | DROP | Options garbled by OCR
+G12302 | DROP | Question and options garbled; mixed content
+G12001 | NOTE | OCR junk removed from stem; answer per key
+G05205 | NOTE | Key treats RTGS as banking-hours only; since Dec 2020 RTGS is also 24x7
+G05196 | NOTE | Stray text before question removed from stem
+
+## C14_14
+G05224 | printed b | correct d | NEFT is an online payment mode; cash before delivery is only a payment timing, not a mode
+G05212 | NOTE | e-money per key; e-commerce also arguable
+G05222 | NOTE | IMPS minimum is Re 1, so Rs 1000 statement is incorrect
+
+## C14_15
+G11904 | DROP | options (0, 3, 1, 2) do not fit a true/false-style statement; question garbled
+G11917 | NOTE | USSD is a communication protocol (though *99# is a USSD-based service); key answer (a) accepted
+G11871 | NOTE | Key accepts Automated Teller Machine (b)
+
+## C14_16
+G11923 | DROP | option (d) truncated ("Universal"), options broken
+G01218 | printed b | correct c | a virus attaches itself to a host program; Trojan horse is disguised malware, not an attached virus
+G12054 | NOTE | QSAM code *99*99# accepted per exam key
+G01071 | NOTE | partition table accepted per key
+
+## C14_17
+G02388 | printed a | correct b | a, c and d are all true statements about a logic bomb, so All of these
+G02393 | NOTE | System virus vs Disk virus arguable; kept printed key d
+
+## C14_18
+G02424 | NOTE | Vienna is really a file-infector (COM) virus; kept the exam key b
+G02431 | NOTE | Trojan is not strictly a virus; exam key a kept
+
+## C14_19
+G02450 | NOTE | option (c) is garbled but key accepts (d) All of the above
+G02821 | NOTE | antivirus is application software in strict terms, but the exam key accepts (a) program code
+
+## C14_21
+G05194 | NOTE | stem had junk prefix text; cleaned to the IECT applications question, key b
+G05195 | NOTE | stem had junk prefix text; cleaned, key d
+G05288 | NOTE | IT Act passed May 2000, notified 17 Oct 2000; option June 2000 is the exam key
+G05113 | NOTE | arguable; data security is the accepted key
+
+## C14_22
+G05364 | DROP | both (b) Authorization and (d) Authenticity are not part of the CIA triad (two correct options)
+G07836 | NOTE | Google Docs has Suggesting mode rather than a feature named Track changes; key d accepted
+G07838 | NOTE | Ctrl+S in Google Docs triggers save/sync to Drive; key c accepted
+G05378 | NOTE | key (ICICI) accepted for first mobile ATM
+
+## C14_23
+G08974 | DROP | option (d) truncated
+G10563 | DROP | options (c),(d) truncated and stem garbled
+G11866 | DROP | option (a) garbled, option (d) truncated
+G12028 | DROP | stem items 1-4 missing
+G12040 | DROP | option (d) truncated
+
+## C15_01
+G05124 | NOTE | IECT expansion is non-standard; option (b) is the key's accepted answer
+G05137 | NOTE | MOEMS standard form is Micro-Opto-Electro-Mechanical Systems; option (b) with trailing 'Source' is the only close match
+G05165 | NOTE | VIRUS is a popular backronym, not a true acronym; exam key accepts (b)
+
+## C15_02
+G05178 | NOTE | ASP can also mean Active Server Page (d); key answer is (b) Application Service Provider
+G05235 | NOTE | Educational services is not among the listed IECT applications in the source text
+G05501 | NOTE | Stem carries lettered A-D phrases; options (a)-(d) map to B, A, D, C
+G10405 | NOTE | Stem garbled by OCR ('peevee peelee nw~'); reconstructed as DDE question
+G11387 | NOTE | Option (d) has typo 'Plateform'; OPC = Open Platform Communications, only close option
+
+## C15_03
+G05123 | NOTE | option (a) reads 'Real' for 'Really Simple Syndication'; accepted as key answer
+G05127 | NOTE | Wi-Fi is a trademark, 'Wireless Fidelity' is the key's expansion
+G05160 | NOTE | 'Universal Resource Locator' is an old form; modern RFC form is Uniform
+
+## C15_04
+G05129 | DROP | SWOT is a management/business term, not computer knowledge
+G05141 | DROP | ITR (Income Tax Return) is a tax question, not computer knowledge
+G05138 | NOTE | official expansion is Automated Teller Machine; (a) Automatic is the common variant, key (b) accepted
+G05232 | NOTE | ABC is an education-policy item with digital platform (DigiLocker); kept as key answer
+G05308 | NOTE | option (d) misspelled 'shale's' for Sholes; kept text as printed
+
+## C15_05
+G05321 | NOTE | option (d) has TCL (a Chinese firm); likely typo for TCS; key (d) accepted
+G05351 | NOTE | key says IBM 1998; commercial USB drives appeared in 2000; exam key 1998 followed
+G11936 | NOTE | arguable; Akodara (Gujarat) is usually called first digital village; printed key Kerala followed
+G05242 | NOTE | official site is passportindia.gov.in (SRC text wrong, key b is right)
+
+## C15_06
+G05266 | DROP | options (b) and (c) are identical ("CISC and RISK") and RISK is misspelt; no single correct option
+G05259 | NOTE | prototype model (d) is also iterative prototyping; key (b) spiral followed
+
+## C15_07
+G11999 | NOTE | key (c) Portability is a product quality; Timeliness is also not a standard process-quality attribute, but answer kept as the exam key
+G05315 | NOTE | D (graphical format) matched to Browser per the exam key, though GIF/JPEG would be the real answer
+
+## C15_08
+G10964 | DROP | garbled question text ('example of continuity ? nw?') and unclear options
+G12235 | printed c | correct d | not backing up data leads to data loss; option d is the only sensible one (options a and b partly garbled in source)
+G05371 | NOTE | strictly a differential backup is 'since last full backup'; exam key accepts Incremental Backup
+G02811 | NOTE | redBus now also books trains/flights via partners; answer kept as key (Ticket New is movie/event only)
+
+## C15_09
+G05320 | NOTE | stem garbled ("only"); key (a) accepted
+G05332 | NOTE | CERT-In per key; legally MeitY issues blocking orders under IT Act 69A
+G05338 | NOTE | key says Optical storage is not an IT term; arguable
+G05339 | NOTE | key (c) accepted; arguable
+
+## C15_10
+G05350 | NOTE | key (b) accepted; arguable
+G05358 | NOTE | stem garbled; options (a) and (c) duplicate; (d) clear
+G05367 | NOTE | key (c) accepted; (a)/(d) also plausible
+G05368 | NOTE | key (c) accepted; technically microcode is in ROM
+G07903 | NOTE | stem says "extension" but means full form; (c) B correct
